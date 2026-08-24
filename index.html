@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>JLPT Quest</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ===================== DASHBOARD ===================== -->
+  <section id="screen-dashboard" class="screen active">
+    <div class="dash-header">
+      <h1>JLPT Quest</h1>
+      <button id="btn-nav-settings" class="btn-icon" aria-label="設定">⚙️</button>
+    </div>
+    <p class="subtitle">每天一點日語，穩穩衝向合格</p>
+
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="stat-value" id="dash-streak">0</div>
+        <div class="stat-label">連續天數 🔥</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-value" id="dash-xp">0</div>
+        <div class="stat-label">經驗值 XP</div>
+      </div>
+    </div>
+
+    <div id="dash-levels" class="level-progress-list"></div>
+
+    <button id="btn-start-daily" class="btn btn-primary">開始今日練習</button>
+
+    <div class="nav-cards">
+      <button id="btn-nav-vocab" class="nav-card">
+        <span class="nav-icon">📚</span>
+        <span class="nav-title">單字本</span>
+      </button>
+      <button id="btn-nav-grammar" class="nav-card">
+        <span class="nav-icon">📖</span>
+        <span class="nav-title">文法點</span>
+      </button>
+      <button id="btn-nav-reading" class="nav-card">
+        <span class="nav-icon">📰</span>
+        <span class="nav-title">閱讀庫</span>
+      </button>
+      <button id="btn-nav-stats" class="nav-card">
+        <span class="nav-icon">📊</span>
+        <span class="nav-title">統計</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== SESSION (practice runner) ===================== -->
+  <section id="screen-session" class="screen">
+    <button class="btn-back-small" data-target="screen-dashboard">← 返回</button>
+    <div id="session-progress" class="session-progress">第 1/1 題</div>
+
+    <div id="session-card" class="session-card"></div>
+
+    <button id="btn-session-speak" class="btn-icon btn-speak" aria-label="播放發音">🔊</button>
+
+    <div id="session-choices" class="choices-grid"></div>
+
+    <div id="session-feedback" class="session-feedback"></div>
+
+    <button id="btn-session-next" class="btn btn-primary" style="display:none;">下一題</button>
+  </section>
+
+  <!-- ===================== VOCAB LIST ===================== -->
+  <section id="screen-vocab" class="screen">
+    <button class="btn-back-small" data-target="screen-dashboard">← 返回</button>
+    <h2>單字本</h2>
+
+    <div class="chip-row" id="vocab-level-chips">
+      <button class="chip active" data-value="all">全部</button>
+      <button class="chip" data-value="n5">N5</button>
+      <button class="chip" data-value="n4">N4</button>
+      <button class="chip" data-value="n3">N3</button>
+      <button class="chip" data-value="n2">N2</button>
+      <button class="chip" data-value="n1">N1</button>
+    </div>
+    <div class="chip-row" id="vocab-status-chips">
+      <button class="chip active" data-value="all">全部</button>
+      <button class="chip" data-value="新">新</button>
+      <button class="chip" data-value="學習中">學習中</button>
+      <button class="chip" data-value="熟悉">熟悉</button>
+      <button class="chip" data-value="精通">精通</button>
+    </div>
+
+    <input id="vocab-search" class="search-input" type="search" placeholder="搜尋單字或意思...">
+
+    <div id="vocab-list" class="item-list"></div>
+    <div id="vocab-detail" class="detail-panel" style="display:none;"></div>
+  </section>
+
+  <!-- ===================== GRAMMAR LIST ===================== -->
+  <section id="screen-grammar" class="screen">
+    <button class="btn-back-small" data-target="screen-dashboard">← 返回</button>
+    <h2>文法點</h2>
+
+    <div class="chip-row" id="grammar-level-chips">
+      <button class="chip active" data-value="all">全部</button>
+      <button class="chip" data-value="n5">N5</button>
+      <button class="chip" data-value="n4">N4</button>
+      <button class="chip" data-value="n3">N3</button>
+      <button class="chip" data-value="n2">N2</button>
+      <button class="chip" data-value="n1">N1</button>
+    </div>
+
+    <div id="grammar-list" class="item-list"></div>
+    <div id="grammar-detail" class="detail-panel" style="display:none;"></div>
+  </section>
+
+  <!-- ===================== READING LIST ===================== -->
+  <section id="screen-reading" class="screen">
+    <button class="btn-back-small" data-target="screen-dashboard">← 返回</button>
+    <h2>閱讀庫</h2>
+
+    <div class="chip-row" id="reading-level-chips">
+      <button class="chip active" data-value="all">全部</button>
+      <button class="chip" data-value="n5">N5</button>
+      <button class="chip" data-value="n4">N4</button>
+      <button class="chip" data-value="n3">N3</button>
+      <button class="chip" data-value="n2">N2</button>
+      <button class="chip" data-value="n1">N1</button>
+    </div>
+
+    <div id="reading-list" class="item-list"></div>
+  </section>
+
+  <!-- ===================== READING DETAIL ===================== -->
+  <section id="screen-reading-detail" class="screen">
+    <button class="btn-back-small" data-target="screen-reading">← 返回</button>
+    <h2 id="reading-detail-title"></h2>
+
+    <label class="toggle-row">
+      <input type="checkbox" id="reading-furigana-toggle">
+      顯示假名
+    </label>
+
+    <div id="reading-paragraphs" class="reading-paragraphs"></div>
+
+    <button id="btn-reading-start-quiz" class="btn btn-primary">開始理解測驗</button>
+
+    <div id="reading-quiz-area" class="reading-quiz-area"></div>
+  </section>
+
+  <!-- ===================== STATS ===================== -->
+  <section id="screen-stats" class="screen">
+    <button class="btn-back-small" data-target="screen-dashboard">← 返回</button>
+    <h2>統計</h2>
+
+    <h3>最近 70 天練習狀況</h3>
+    <div id="stats-heatmap" class="heatmap-grid"></div>
+
+    <h3>各級別熟練度</h3>
+    <div id="stats-levels" class="level-progress-list"></div>
+
+    <h3>錯題紀錄</h3>
+    <div id="stats-wronglist" class="item-list"></div>
+  </section>
+
+  <!-- ===================== SETTINGS ===================== -->
+  <section id="screen-settings" class="screen">
+    <button class="btn-back-small" data-target="screen-dashboard">← 返回</button>
+    <h2>設定</h2>
+
+    <label class="form-row">
+      目標考試日期
+      <input type="date" id="setting-exam-date">
+    </label>
+
+    <label class="form-row">
+      每日目標題數
+      <input type="number" id="setting-daily-goal" min="5" max="50" step="1">
+    </label>
+
+    <label class="toggle-row">
+      <input type="checkbox" id="setting-furigana-default">
+      預設顯示假名
+    </label>
+
+    <label class="form-row">
+      發音語速：<span id="setting-tts-rate-value">0.9</span>
+      <input type="range" id="setting-tts-rate" min="0.5" max="1.5" step="0.1">
+    </label>
+
+    <button id="btn-settings-save" class="btn btn-primary">儲存設定</button>
+  </section>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/srs.js"></script>
+<script src="js/tts.js"></script>
+<script src="js/dataLoader.js"></script>
+<script src="js/vocabEngine.js"></script>
+<script src="js/grammarEngine.js"></script>
+<script src="js/readingEngine.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

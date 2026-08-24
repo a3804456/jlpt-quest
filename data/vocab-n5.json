@@ -1,0 +1,5605 @@
+[
+  {
+    "id": "n5-v001",
+    "level": "N5",
+    "word": "食べる",
+    "reading": "たべる",
+    "pos": "動詞",
+    "meaning_zh": "吃",
+    "example": {
+      "jp": "朝ご飯を食べる。",
+      "reading": "あさごはんをたべる。",
+      "zh": "吃早餐。"
+    }
+  },
+  {
+    "id": "n5-v002",
+    "level": "N5",
+    "word": "飲む",
+    "reading": "のむ",
+    "pos": "動詞",
+    "meaning_zh": "喝",
+    "example": {
+      "jp": "水を飲みます。",
+      "reading": "みずをのみます。",
+      "zh": "喝水。"
+    }
+  },
+  {
+    "id": "n5-v003",
+    "level": "N5",
+    "word": "見る",
+    "reading": "みる",
+    "pos": "動詞",
+    "meaning_zh": "看",
+    "example": {
+      "jp": "テレビを見ます。",
+      "reading": "てれびをみます。",
+      "zh": "看電視。"
+    }
+  },
+  {
+    "id": "n5-v004",
+    "level": "N5",
+    "word": "聞く",
+    "reading": "きく",
+    "pos": "動詞",
+    "meaning_zh": "聽;問",
+    "example": {
+      "jp": "音楽を聞きます。",
+      "reading": "おんがくをききます。",
+      "zh": "聽音樂。"
+    }
+  },
+  {
+    "id": "n5-v005",
+    "level": "N5",
+    "word": "話す",
+    "reading": "はなす",
+    "pos": "動詞",
+    "meaning_zh": "說話",
+    "example": {
+      "jp": "日本語で話します。",
+      "reading": "にほんごではなします。",
+      "zh": "用日語說話。"
+    }
+  },
+  {
+    "id": "n5-v006",
+    "level": "N5",
+    "word": "読む",
+    "reading": "よむ",
+    "pos": "動詞",
+    "meaning_zh": "讀",
+    "example": {
+      "jp": "本を読みます。",
+      "reading": "ほんをよみます。",
+      "zh": "讀書。"
+    }
+  },
+  {
+    "id": "n5-v007",
+    "level": "N5",
+    "word": "書く",
+    "reading": "かく",
+    "pos": "動詞",
+    "meaning_zh": "寫",
+    "example": {
+      "jp": "手紙を書きます。",
+      "reading": "てがみをかきます。",
+      "zh": "寫信。"
+    }
+  },
+  {
+    "id": "n5-v008",
+    "level": "N5",
+    "word": "行く",
+    "reading": "いく",
+    "pos": "動詞",
+    "meaning_zh": "去",
+    "example": {
+      "jp": "学校へ行きます。",
+      "reading": "がっこうへいきます。",
+      "zh": "去學校。"
+    }
+  },
+  {
+    "id": "n5-v009",
+    "level": "N5",
+    "word": "来る",
+    "reading": "くる",
+    "pos": "動詞",
+    "meaning_zh": "來",
+    "example": {
+      "jp": "友達が来ます。",
+      "reading": "ともだちがきます。",
+      "zh": "朋友要來。"
+    }
+  },
+  {
+    "id": "n5-v010",
+    "level": "N5",
+    "word": "帰る",
+    "reading": "かえる",
+    "pos": "動詞",
+    "meaning_zh": "回去",
+    "example": {
+      "jp": "家へ帰ります。",
+      "reading": "いえへかえります。",
+      "zh": "回家。"
+    }
+  },
+  {
+    "id": "n5-v011",
+    "level": "N5",
+    "word": "買う",
+    "reading": "かう",
+    "pos": "動詞",
+    "meaning_zh": "買",
+    "example": {
+      "jp": "パンを買います。",
+      "reading": "ぱんをかいます。",
+      "zh": "買麵包。"
+    }
+  },
+  {
+    "id": "n5-v012",
+    "level": "N5",
+    "word": "売る",
+    "reading": "うる",
+    "pos": "動詞",
+    "meaning_zh": "賣",
+    "example": {
+      "jp": "花を売ります。",
+      "reading": "はなをうります。",
+      "zh": "賣花。"
+    }
+  },
+  {
+    "id": "n5-v013",
+    "level": "N5",
+    "word": "する",
+    "reading": "する",
+    "pos": "動詞",
+    "meaning_zh": "做",
+    "example": {
+      "jp": "勉強をします。",
+      "reading": "べんきょうをします。",
+      "zh": "做功課。"
+    }
+  },
+  {
+    "id": "n5-v014",
+    "level": "N5",
+    "word": "休む",
+    "reading": "やすむ",
+    "pos": "動詞",
+    "meaning_zh": "休息;請假",
+    "example": {
+      "jp": "今日は休みます。",
+      "reading": "きょうはやすみます。",
+      "zh": "今天休息。"
+    }
+  },
+  {
+    "id": "n5-v015",
+    "level": "N5",
+    "word": "寝る",
+    "reading": "ねる",
+    "pos": "動詞",
+    "meaning_zh": "睡覺",
+    "example": {
+      "jp": "早く寝ます。",
+      "reading": "はやくねます。",
+      "zh": "早點睡覺。"
+    }
+  },
+  {
+    "id": "n5-v016",
+    "level": "N5",
+    "word": "起きる",
+    "reading": "おきる",
+    "pos": "動詞",
+    "meaning_zh": "起床",
+    "example": {
+      "jp": "七時に起きます。",
+      "reading": "しちじにおきます。",
+      "zh": "七點起床。"
+    }
+  },
+  {
+    "id": "n5-v017",
+    "level": "N5",
+    "word": "働く",
+    "reading": "はたらく",
+    "pos": "動詞",
+    "meaning_zh": "工作",
+    "example": {
+      "jp": "会社で働きます。",
+      "reading": "かいしゃではたらきます。",
+      "zh": "在公司工作。"
+    }
+  },
+  {
+    "id": "n5-v018",
+    "level": "N5",
+    "word": "勉強する",
+    "reading": "べんきょうする",
+    "pos": "動詞",
+    "meaning_zh": "學習",
+    "example": {
+      "jp": "日本語を勉強します。",
+      "reading": "にほんごをべんきょうします。",
+      "zh": "學習日語。"
+    }
+  },
+  {
+    "id": "n5-v019",
+    "level": "N5",
+    "word": "習う",
+    "reading": "ならう",
+    "pos": "動詞",
+    "meaning_zh": "學習;學",
+    "example": {
+      "jp": "ピアノを習います。",
+      "reading": "ぴあのをならいます。",
+      "zh": "學鋼琴。"
+    }
+  },
+  {
+    "id": "n5-v020",
+    "level": "N5",
+    "word": "教える",
+    "reading": "おしえる",
+    "pos": "動詞",
+    "meaning_zh": "教;告訴",
+    "example": {
+      "jp": "英語を教えます。",
+      "reading": "えいごをおしえます。",
+      "zh": "教英語。"
+    }
+  },
+  {
+    "id": "n5-v021",
+    "level": "N5",
+    "word": "待つ",
+    "reading": "まつ",
+    "pos": "動詞",
+    "meaning_zh": "等待",
+    "example": {
+      "jp": "駅で待ちます。",
+      "reading": "えきでまちます。",
+      "zh": "在車站等。"
+    }
+  },
+  {
+    "id": "n5-v022",
+    "level": "N5",
+    "word": "会う",
+    "reading": "あう",
+    "pos": "動詞",
+    "meaning_zh": "見面",
+    "example": {
+      "jp": "友達に会います。",
+      "reading": "ともだちにあいます。",
+      "zh": "跟朋友見面。"
+    }
+  },
+  {
+    "id": "n5-v023",
+    "level": "N5",
+    "word": "立つ",
+    "reading": "たつ",
+    "pos": "動詞",
+    "meaning_zh": "站立",
+    "example": {
+      "jp": "ここに立ってください。",
+      "reading": "ここにたってください。",
+      "zh": "請站在這裡。"
+    }
+  },
+  {
+    "id": "n5-v024",
+    "level": "N5",
+    "word": "座る",
+    "reading": "すわる",
+    "pos": "動詞",
+    "meaning_zh": "坐",
+    "example": {
+      "jp": "椅子に座ります。",
+      "reading": "いすにすわります。",
+      "zh": "坐在椅子上。"
+    }
+  },
+  {
+    "id": "n5-v025",
+    "level": "N5",
+    "word": "歩く",
+    "reading": "あるく",
+    "pos": "動詞",
+    "meaning_zh": "走路",
+    "example": {
+      "jp": "公園を歩きます。",
+      "reading": "こうえんをあるきます。",
+      "zh": "在公園走路。"
+    }
+  },
+  {
+    "id": "n5-v026",
+    "level": "N5",
+    "word": "走る",
+    "reading": "はしる",
+    "pos": "動詞",
+    "meaning_zh": "跑",
+    "example": {
+      "jp": "毎朝走ります。",
+      "reading": "まいあさはしります。",
+      "zh": "每天早上跑步。"
+    }
+  },
+  {
+    "id": "n5-v027",
+    "level": "N5",
+    "word": "入る",
+    "reading": "はいる",
+    "pos": "動詞",
+    "meaning_zh": "進入",
+    "example": {
+      "jp": "部屋に入ります。",
+      "reading": "へやにはいります。",
+      "zh": "進房間。"
+    }
+  },
+  {
+    "id": "n5-v028",
+    "level": "N5",
+    "word": "出る",
+    "reading": "でる",
+    "pos": "動詞",
+    "meaning_zh": "出去;離開",
+    "example": {
+      "jp": "家を出ます。",
+      "reading": "いえをでます。",
+      "zh": "離開家。"
+    }
+  },
+  {
+    "id": "n5-v029",
+    "level": "N5",
+    "word": "入れる",
+    "reading": "いれる",
+    "pos": "動詞",
+    "meaning_zh": "放入",
+    "example": {
+      "jp": "砂糖を入れます。",
+      "reading": "さとうをいれます。",
+      "zh": "放入砂糖。"
+    }
+  },
+  {
+    "id": "n5-v030",
+    "level": "N5",
+    "word": "出す",
+    "reading": "だす",
+    "pos": "動詞",
+    "meaning_zh": "拿出;寄出",
+    "example": {
+      "jp": "手紙を出します。",
+      "reading": "てがみをだします。",
+      "zh": "寄信。"
+    }
+  },
+  {
+    "id": "n5-v031",
+    "level": "N5",
+    "word": "開ける",
+    "reading": "あける",
+    "pos": "動詞",
+    "meaning_zh": "打開",
+    "example": {
+      "jp": "窓を開けます。",
+      "reading": "まどをあけます。",
+      "zh": "打開窗戶。"
+    }
+  },
+  {
+    "id": "n5-v032",
+    "level": "N5",
+    "word": "閉める",
+    "reading": "しめる",
+    "pos": "動詞",
+    "meaning_zh": "關閉",
+    "example": {
+      "jp": "ドアを閉めます。",
+      "reading": "どあをしめます。",
+      "zh": "關門。"
+    }
+  },
+  {
+    "id": "n5-v033",
+    "level": "N5",
+    "word": "開く",
+    "reading": "あく",
+    "pos": "動詞",
+    "meaning_zh": "打開(自動詞)",
+    "example": {
+      "jp": "店が開きます。",
+      "reading": "みせがあきます。",
+      "zh": "店開了。"
+    }
+  },
+  {
+    "id": "n5-v034",
+    "level": "N5",
+    "word": "閉まる",
+    "reading": "しまる",
+    "pos": "動詞",
+    "meaning_zh": "關閉(自動詞)",
+    "example": {
+      "jp": "店が閉まります。",
+      "reading": "みせがしまります。",
+      "zh": "店關了。"
+    }
+  },
+  {
+    "id": "n5-v035",
+    "level": "N5",
+    "word": "消す",
+    "reading": "けす",
+    "pos": "動詞",
+    "meaning_zh": "關掉;消除",
+    "example": {
+      "jp": "電気を消します。",
+      "reading": "でんきをけします。",
+      "zh": "關燈。"
+    }
+  },
+  {
+    "id": "n5-v036",
+    "level": "N5",
+    "word": "点ける",
+    "reading": "つける",
+    "pos": "動詞",
+    "meaning_zh": "打開(電器)",
+    "example": {
+      "jp": "電気をつけます。",
+      "reading": "でんきをつけます。",
+      "zh": "開燈。"
+    }
+  },
+  {
+    "id": "n5-v037",
+    "level": "N5",
+    "word": "使う",
+    "reading": "つかう",
+    "pos": "動詞",
+    "meaning_zh": "使用",
+    "example": {
+      "jp": "辞書を使います。",
+      "reading": "じしょをつかいます。",
+      "zh": "使用字典。"
+    }
+  },
+  {
+    "id": "n5-v038",
+    "level": "N5",
+    "word": "作る",
+    "reading": "つくる",
+    "pos": "動詞",
+    "meaning_zh": "製作",
+    "example": {
+      "jp": "料理を作ります。",
+      "reading": "りょうりをつくります。",
+      "zh": "做菜。"
+    }
+  },
+  {
+    "id": "n5-v039",
+    "level": "N5",
+    "word": "持つ",
+    "reading": "もつ",
+    "pos": "動詞",
+    "meaning_zh": "拿;持有",
+    "example": {
+      "jp": "かばんを持ちます。",
+      "reading": "かばんをもちます。",
+      "zh": "拿包包。"
+    }
+  },
+  {
+    "id": "n5-v040",
+    "level": "N5",
+    "word": "洗う",
+    "reading": "あらう",
+    "pos": "動詞",
+    "meaning_zh": "洗",
+    "example": {
+      "jp": "手を洗います。",
+      "reading": "てをあらいます。",
+      "zh": "洗手。"
+    }
+  },
+  {
+    "id": "n5-v041",
+    "level": "N5",
+    "word": "切る",
+    "reading": "きる",
+    "pos": "動詞",
+    "meaning_zh": "切",
+    "example": {
+      "jp": "野菜を切ります。",
+      "reading": "やさいをきります。",
+      "zh": "切菜。"
+    }
+  },
+  {
+    "id": "n5-v042",
+    "level": "N5",
+    "word": "撮る",
+    "reading": "とる",
+    "pos": "動詞",
+    "meaning_zh": "拍照",
+    "example": {
+      "jp": "写真を撮ります。",
+      "reading": "しゃしんをとります。",
+      "zh": "拍照。"
+    }
+  },
+  {
+    "id": "n5-v043",
+    "level": "N5",
+    "word": "取る",
+    "reading": "とる",
+    "pos": "動詞",
+    "meaning_zh": "拿;取得",
+    "example": {
+      "jp": "本を取ります。",
+      "reading": "ほんをとります。",
+      "zh": "拿書。"
+    }
+  },
+  {
+    "id": "n5-v044",
+    "level": "N5",
+    "word": "送る",
+    "reading": "おくる",
+    "pos": "動詞",
+    "meaning_zh": "寄送",
+    "example": {
+      "jp": "メールを送ります。",
+      "reading": "めーるをおくります。",
+      "zh": "寄郵件。"
+    }
+  },
+  {
+    "id": "n5-v045",
+    "level": "N5",
+    "word": "貸す",
+    "reading": "かす",
+    "pos": "動詞",
+    "meaning_zh": "借出",
+    "example": {
+      "jp": "本を貸します。",
+      "reading": "ほんをかします。",
+      "zh": "把書借出去。"
+    }
+  },
+  {
+    "id": "n5-v046",
+    "level": "N5",
+    "word": "借りる",
+    "reading": "かりる",
+    "pos": "動詞",
+    "meaning_zh": "借入",
+    "example": {
+      "jp": "お金を借ります。",
+      "reading": "おかねをかります。",
+      "zh": "借錢。"
+    }
+  },
+  {
+    "id": "n5-v047",
+    "level": "N5",
+    "word": "返す",
+    "reading": "かえす",
+    "pos": "動詞",
+    "meaning_zh": "歸還",
+    "example": {
+      "jp": "本を返します。",
+      "reading": "ほんをかえします。",
+      "zh": "還書。"
+    }
+  },
+  {
+    "id": "n5-v048",
+    "level": "N5",
+    "word": "渡す",
+    "reading": "わたす",
+    "pos": "動詞",
+    "meaning_zh": "遞交",
+    "example": {
+      "jp": "切符を渡します。",
+      "reading": "きっぷをわたします。",
+      "zh": "遞出車票。"
+    }
+  },
+  {
+    "id": "n5-v049",
+    "level": "N5",
+    "word": "覚える",
+    "reading": "おぼえる",
+    "pos": "動詞",
+    "meaning_zh": "記住",
+    "example": {
+      "jp": "単語を覚えます。",
+      "reading": "たんごをおぼえます。",
+      "zh": "記單字。"
+    }
+  },
+  {
+    "id": "n5-v050",
+    "level": "N5",
+    "word": "忘れる",
+    "reading": "わすれる",
+    "pos": "動詞",
+    "meaning_zh": "忘記",
+    "example": {
+      "jp": "傘を忘れました。",
+      "reading": "かさをわすれました。",
+      "zh": "忘記帶傘了。"
+    }
+  },
+  {
+    "id": "n5-v051",
+    "level": "N5",
+    "word": "分かる",
+    "reading": "わかる",
+    "pos": "動詞",
+    "meaning_zh": "明白;懂",
+    "example": {
+      "jp": "意味が分かります。",
+      "reading": "いみがわかります。",
+      "zh": "明白意思。"
+    }
+  },
+  {
+    "id": "n5-v052",
+    "level": "N5",
+    "word": "知る",
+    "reading": "しる",
+    "pos": "動詞",
+    "meaning_zh": "知道",
+    "example": {
+      "jp": "答えを知っています。",
+      "reading": "こたえをしっています。",
+      "zh": "知道答案。"
+    }
+  },
+  {
+    "id": "n5-v053",
+    "level": "N5",
+    "word": "要る",
+    "reading": "いる",
+    "pos": "動詞",
+    "meaning_zh": "需要",
+    "example": {
+      "jp": "お金が要ります。",
+      "reading": "おかねがいります。",
+      "zh": "需要錢。"
+    }
+  },
+  {
+    "id": "n5-v054",
+    "level": "N5",
+    "word": "違う",
+    "reading": "ちがう",
+    "pos": "動詞",
+    "meaning_zh": "不同;不對",
+    "example": {
+      "jp": "答えが違います。",
+      "reading": "こたえがちがいます。",
+      "zh": "答案不對。"
+    }
+  },
+  {
+    "id": "n5-v055",
+    "level": "N5",
+    "word": "困る",
+    "reading": "こまる",
+    "pos": "動詞",
+    "meaning_zh": "困擾",
+    "example": {
+      "jp": "お金がなくて困ります。",
+      "reading": "おかねがなくてこまります。",
+      "zh": "沒有錢很困擾。"
+    }
+  },
+  {
+    "id": "n5-v056",
+    "level": "N5",
+    "word": "死ぬ",
+    "reading": "しぬ",
+    "pos": "動詞",
+    "meaning_zh": "死亡",
+    "example": {
+      "jp": "犬が死にました。",
+      "reading": "いぬがしにました。",
+      "zh": "狗死了。"
+    }
+  },
+  {
+    "id": "n5-v057",
+    "level": "N5",
+    "word": "生まれる",
+    "reading": "うまれる",
+    "pos": "動詞",
+    "meaning_zh": "出生",
+    "example": {
+      "jp": "子供が生まれました。",
+      "reading": "こどもがうまれました。",
+      "zh": "孩子出生了。"
+    }
+  },
+  {
+    "id": "n5-v058",
+    "level": "N5",
+    "word": "住む",
+    "reading": "すむ",
+    "pos": "動詞",
+    "meaning_zh": "居住",
+    "example": {
+      "jp": "東京に住んでいます。",
+      "reading": "とうきょうにすんでいます。",
+      "zh": "住在東京。"
+    }
+  },
+  {
+    "id": "n5-v059",
+    "level": "N5",
+    "word": "結婚する",
+    "reading": "けっこんする",
+    "pos": "動詞",
+    "meaning_zh": "結婚",
+    "example": {
+      "jp": "来年結婚します。",
+      "reading": "らいねんけっこんします。",
+      "zh": "明年結婚。"
+    }
+  },
+  {
+    "id": "n5-v060",
+    "level": "N5",
+    "word": "旅行する",
+    "reading": "りょこうする",
+    "pos": "動詞",
+    "meaning_zh": "旅行",
+    "example": {
+      "jp": "日本を旅行します。",
+      "reading": "にほんをりょこうします。",
+      "zh": "去日本旅行。"
+    }
+  },
+  {
+    "id": "n5-v061",
+    "level": "N5",
+    "word": "散歩する",
+    "reading": "さんぽする",
+    "pos": "動詞",
+    "meaning_zh": "散步",
+    "example": {
+      "jp": "公園を散歩します。",
+      "reading": "こうえんをさんぽします。",
+      "zh": "在公園散步。"
+    }
+  },
+  {
+    "id": "n5-v062",
+    "level": "N5",
+    "word": "運動する",
+    "reading": "うんどうする",
+    "pos": "動詞",
+    "meaning_zh": "運動",
+    "example": {
+      "jp": "毎日運動します。",
+      "reading": "まいにちうんどうします。",
+      "zh": "每天運動。"
+    }
+  },
+  {
+    "id": "n5-v063",
+    "level": "N5",
+    "word": "練習する",
+    "reading": "れんしゅうする",
+    "pos": "動詞",
+    "meaning_zh": "練習",
+    "example": {
+      "jp": "歌を練習します。",
+      "reading": "うたをれんしゅうします。",
+      "zh": "練習唱歌。"
+    }
+  },
+  {
+    "id": "n5-v064",
+    "level": "N5",
+    "word": "掃除する",
+    "reading": "そうじする",
+    "pos": "動詞",
+    "meaning_zh": "打掃",
+    "example": {
+      "jp": "部屋を掃除します。",
+      "reading": "へやをそうじします。",
+      "zh": "打掃房間。"
+    }
+  },
+  {
+    "id": "n5-v065",
+    "level": "N5",
+    "word": "洗濯する",
+    "reading": "せんたくする",
+    "pos": "動詞",
+    "meaning_zh": "洗衣服",
+    "example": {
+      "jp": "服を洗濯します。",
+      "reading": "ふくをせんたくします。",
+      "zh": "洗衣服。"
+    }
+  },
+  {
+    "id": "n5-v066",
+    "level": "N5",
+    "word": "料理する",
+    "reading": "りょうりする",
+    "pos": "動詞",
+    "meaning_zh": "做菜",
+    "example": {
+      "jp": "晩ご飯を料理します。",
+      "reading": "ばんごはんをりょうりします。",
+      "zh": "做晚餐。"
+    }
+  },
+  {
+    "id": "n5-v067",
+    "level": "N5",
+    "word": "買い物する",
+    "reading": "かいものする",
+    "pos": "動詞",
+    "meaning_zh": "購物",
+    "example": {
+      "jp": "デパートで買い物します。",
+      "reading": "でぱーとでかいものします。",
+      "zh": "在百貨公司購物。"
+    }
+  },
+  {
+    "id": "n5-v068",
+    "level": "N5",
+    "word": "電話する",
+    "reading": "でんわする",
+    "pos": "動詞",
+    "meaning_zh": "打電話",
+    "example": {
+      "jp": "母に電話します。",
+      "reading": "ははにでんわします。",
+      "zh": "打電話給媽媽。"
+    }
+  },
+  {
+    "id": "n5-v069",
+    "level": "N5",
+    "word": "質問する",
+    "reading": "しつもんする",
+    "pos": "動詞",
+    "meaning_zh": "提問",
+    "example": {
+      "jp": "先生に質問します。",
+      "reading": "せんせいにしつもんします。",
+      "zh": "向老師提問。"
+    }
+  },
+  {
+    "id": "n5-v070",
+    "level": "N5",
+    "word": "答える",
+    "reading": "こたえる",
+    "pos": "動詞",
+    "meaning_zh": "回答",
+    "example": {
+      "jp": "質問に答えます。",
+      "reading": "しつもんにこたえます。",
+      "zh": "回答問題。"
+    }
+  },
+  {
+    "id": "n5-v071",
+    "level": "N5",
+    "word": "始まる",
+    "reading": "はじまる",
+    "pos": "動詞",
+    "meaning_zh": "開始(自動詞)",
+    "example": {
+      "jp": "授業が始まります。",
+      "reading": "じゅぎょうがはじまります。",
+      "zh": "課開始了。"
+    }
+  },
+  {
+    "id": "n5-v072",
+    "level": "N5",
+    "word": "始める",
+    "reading": "はじめる",
+    "pos": "動詞",
+    "meaning_zh": "開始(他動詞)",
+    "example": {
+      "jp": "仕事を始めます。",
+      "reading": "しごとをはじめます。",
+      "zh": "開始工作。"
+    }
+  },
+  {
+    "id": "n5-v073",
+    "level": "N5",
+    "word": "終わる",
+    "reading": "おわる",
+    "pos": "動詞",
+    "meaning_zh": "結束",
+    "example": {
+      "jp": "仕事が終わります。",
+      "reading": "しごとがおわります。",
+      "zh": "工作結束了。"
+    }
+  },
+  {
+    "id": "n5-v074",
+    "level": "N5",
+    "word": "泳ぐ",
+    "reading": "およぐ",
+    "pos": "動詞",
+    "meaning_zh": "游泳",
+    "example": {
+      "jp": "海で泳ぎます。",
+      "reading": "うみでおよぎます。",
+      "zh": "在海裡游泳。"
+    }
+  },
+  {
+    "id": "n5-v075",
+    "level": "N5",
+    "word": "歌う",
+    "reading": "うたう",
+    "pos": "動詞",
+    "meaning_zh": "唱歌",
+    "example": {
+      "jp": "歌を歌います。",
+      "reading": "うたをうたいます。",
+      "zh": "唱歌。"
+    }
+  },
+  {
+    "id": "n5-v076",
+    "level": "N5",
+    "word": "踊る",
+    "reading": "おどる",
+    "pos": "動詞",
+    "meaning_zh": "跳舞",
+    "example": {
+      "jp": "ダンスを踊ります。",
+      "reading": "だんすをおどります。",
+      "zh": "跳舞。"
+    }
+  },
+  {
+    "id": "n5-v077",
+    "level": "N5",
+    "word": "笑う",
+    "reading": "わらう",
+    "pos": "動詞",
+    "meaning_zh": "笑",
+    "example": {
+      "jp": "子供が笑います。",
+      "reading": "こどもがわらいます。",
+      "zh": "孩子笑了。"
+    }
+  },
+  {
+    "id": "n5-v078",
+    "level": "N5",
+    "word": "泣く",
+    "reading": "なく",
+    "pos": "動詞",
+    "meaning_zh": "哭",
+    "example": {
+      "jp": "赤ちゃんが泣きます。",
+      "reading": "あかちゃんがなきます。",
+      "zh": "嬰兒哭了。"
+    }
+  },
+  {
+    "id": "n5-v079",
+    "level": "N5",
+    "word": "怒る",
+    "reading": "おこる",
+    "pos": "動詞",
+    "meaning_zh": "生氣",
+    "example": {
+      "jp": "先生が怒りました。",
+      "reading": "せんせいがおこりました。",
+      "zh": "老師生氣了。"
+    }
+  },
+  {
+    "id": "n5-v080",
+    "level": "N5",
+    "word": "急ぐ",
+    "reading": "いそぐ",
+    "pos": "動詞",
+    "meaning_zh": "趕快",
+    "example": {
+      "jp": "駅まで急ぎます。",
+      "reading": "えきまでいそぎます。",
+      "zh": "趕去車站。"
+    }
+  },
+  {
+    "id": "n5-v081",
+    "level": "N5",
+    "word": "止まる",
+    "reading": "とまる",
+    "pos": "動詞",
+    "meaning_zh": "停止",
+    "example": {
+      "jp": "電車が止まります。",
+      "reading": "でんしゃがとまります。",
+      "zh": "電車停下來。"
+    }
+  },
+  {
+    "id": "n5-v082",
+    "level": "N5",
+    "word": "止める",
+    "reading": "とめる",
+    "pos": "動詞",
+    "meaning_zh": "使停止",
+    "example": {
+      "jp": "車を止めます。",
+      "reading": "くるまをとめます。",
+      "zh": "停車。"
+    }
+  },
+  {
+    "id": "n5-v083",
+    "level": "N5",
+    "word": "押す",
+    "reading": "おす",
+    "pos": "動詞",
+    "meaning_zh": "推;按",
+    "example": {
+      "jp": "ボタンを押します。",
+      "reading": "ぼたんをおします。",
+      "zh": "按按鈕。"
+    }
+  },
+  {
+    "id": "n5-v084",
+    "level": "N5",
+    "word": "引く",
+    "reading": "ひく",
+    "pos": "動詞",
+    "meaning_zh": "拉",
+    "example": {
+      "jp": "ドアを引きます。",
+      "reading": "どあをひきます。",
+      "zh": "拉門。"
+    }
+  },
+  {
+    "id": "n5-v085",
+    "level": "N5",
+    "word": "持って行く",
+    "reading": "もっていく",
+    "pos": "動詞",
+    "meaning_zh": "帶去",
+    "example": {
+      "jp": "傘を持って行きます。",
+      "reading": "かさをもっていきます。",
+      "zh": "帶傘去。"
+    }
+  },
+  {
+    "id": "n5-v086",
+    "level": "N5",
+    "word": "持って来る",
+    "reading": "もってくる",
+    "pos": "動詞",
+    "meaning_zh": "帶來",
+    "example": {
+      "jp": "本を持って来ます。",
+      "reading": "ほんをもってきます。",
+      "zh": "帶書來。"
+    }
+  },
+  {
+    "id": "n5-v087",
+    "level": "N5",
+    "word": "乗る",
+    "reading": "のる",
+    "pos": "動詞",
+    "meaning_zh": "搭乘",
+    "example": {
+      "jp": "バスに乗ります。",
+      "reading": "ばすにのります。",
+      "zh": "搭公車。"
+    }
+  },
+  {
+    "id": "n5-v088",
+    "level": "N5",
+    "word": "降りる",
+    "reading": "おりる",
+    "pos": "動詞",
+    "meaning_zh": "下車",
+    "example": {
+      "jp": "駅で降ります。",
+      "reading": "えきでおります。",
+      "zh": "在車站下車。"
+    }
+  },
+  {
+    "id": "n5-v089",
+    "level": "N5",
+    "word": "渡る",
+    "reading": "わたる",
+    "pos": "動詞",
+    "meaning_zh": "過(橋、路)",
+    "example": {
+      "jp": "道を渡ります。",
+      "reading": "みちをわたります。",
+      "zh": "過馬路。"
+    }
+  },
+  {
+    "id": "n5-v090",
+    "level": "N5",
+    "word": "曲がる",
+    "reading": "まがる",
+    "pos": "動詞",
+    "meaning_zh": "轉彎",
+    "example": {
+      "jp": "右に曲がります。",
+      "reading": "みぎにまがります。",
+      "zh": "向右轉。"
+    }
+  },
+  {
+    "id": "n5-v091",
+    "level": "N5",
+    "word": "履く",
+    "reading": "はく",
+    "pos": "動詞",
+    "meaning_zh": "穿(鞋、褲)",
+    "example": {
+      "jp": "靴を履きます。",
+      "reading": "くつをはきます。",
+      "zh": "穿鞋子。"
+    }
+  },
+  {
+    "id": "n5-v092",
+    "level": "N5",
+    "word": "着る",
+    "reading": "きる",
+    "pos": "動詞",
+    "meaning_zh": "穿(上衣)",
+    "example": {
+      "jp": "コートを着ます。",
+      "reading": "こーとをきます。",
+      "zh": "穿外套。"
+    }
+  },
+  {
+    "id": "n5-v093",
+    "level": "N5",
+    "word": "脱ぐ",
+    "reading": "ぬぐ",
+    "pos": "動詞",
+    "meaning_zh": "脫",
+    "example": {
+      "jp": "靴を脱ぎます。",
+      "reading": "くつをぬぎます。",
+      "zh": "脫鞋子。"
+    }
+  },
+  {
+    "id": "n5-v094",
+    "level": "N5",
+    "word": "かぶる",
+    "reading": "かぶる",
+    "pos": "動詞",
+    "meaning_zh": "戴(帽子)",
+    "example": {
+      "jp": "帽子をかぶります。",
+      "reading": "ぼうしをかぶります。",
+      "zh": "戴帽子。"
+    }
+  },
+  {
+    "id": "n5-v095",
+    "level": "N5",
+    "word": "かける",
+    "reading": "かける",
+    "pos": "動詞",
+    "meaning_zh": "戴(眼鏡);打(電話)",
+    "example": {
+      "jp": "眼鏡をかけます。",
+      "reading": "めがねをかけます。",
+      "zh": "戴眼鏡。"
+    }
+  },
+  {
+    "id": "n5-v096",
+    "level": "N5",
+    "word": "習慣がある",
+    "reading": "しゅうかんがある",
+    "pos": "動詞",
+    "meaning_zh": "有習慣",
+    "example": {
+      "jp": "朝散歩する習慣があります。",
+      "reading": "あささんぽするしゅうかんがあります。",
+      "zh": "有早上散步的習慣。"
+    }
+  },
+  {
+    "id": "n5-v097",
+    "level": "N5",
+    "word": "手伝う",
+    "reading": "てつだう",
+    "pos": "動詞",
+    "meaning_zh": "幫忙",
+    "example": {
+      "jp": "母を手伝います。",
+      "reading": "ははをてつだいます。",
+      "zh": "幫忙媽媽。"
+    }
+  },
+  {
+    "id": "n5-v098",
+    "level": "N5",
+    "word": "頑張る",
+    "reading": "がんばる",
+    "pos": "動詞",
+    "meaning_zh": "加油;努力",
+    "example": {
+      "jp": "試験を頑張ります。",
+      "reading": "しけんをがんばります。",
+      "zh": "為考試努力。"
+    }
+  },
+  {
+    "id": "n5-v099",
+    "level": "N5",
+    "word": "止める",
+    "reading": "やめる",
+    "pos": "動詞",
+    "meaning_zh": "停止;戒掉",
+    "example": {
+      "jp": "タバコをやめます。",
+      "reading": "たばこをやめます。",
+      "zh": "戒菸。"
+    }
+  },
+  {
+    "id": "n5-v100",
+    "level": "N5",
+    "word": "できる",
+    "reading": "できる",
+    "pos": "動詞",
+    "meaning_zh": "能;會",
+    "example": {
+      "jp": "日本語ができます。",
+      "reading": "にほんごができます。",
+      "zh": "會日語。"
+    }
+  },
+  {
+    "id": "n5-v101",
+    "level": "N5",
+    "word": "見せる",
+    "reading": "みせる",
+    "pos": "動詞",
+    "meaning_zh": "給...看",
+    "example": {
+      "jp": "写真を見せます。",
+      "reading": "しゃしんをみせます。",
+      "zh": "給你看照片。"
+    }
+  },
+  {
+    "id": "n5-v102",
+    "level": "N5",
+    "word": "大きい",
+    "reading": "おおきい",
+    "pos": "い形容詞",
+    "meaning_zh": "大的",
+    "example": {
+      "jp": "大きい家です。",
+      "reading": "おおきいいえです。",
+      "zh": "大房子。"
+    }
+  },
+  {
+    "id": "n5-v103",
+    "level": "N5",
+    "word": "小さい",
+    "reading": "ちいさい",
+    "pos": "い形容詞",
+    "meaning_zh": "小的",
+    "example": {
+      "jp": "小さい犬です。",
+      "reading": "ちいさいいぬです。",
+      "zh": "小狗。"
+    }
+  },
+  {
+    "id": "n5-v104",
+    "level": "N5",
+    "word": "新しい",
+    "reading": "あたらしい",
+    "pos": "い形容詞",
+    "meaning_zh": "新的",
+    "example": {
+      "jp": "新しい車です。",
+      "reading": "あたらしいくるまです。",
+      "zh": "新車。"
+    }
+  },
+  {
+    "id": "n5-v105",
+    "level": "N5",
+    "word": "古い",
+    "reading": "ふるい",
+    "pos": "い形容詞",
+    "meaning_zh": "舊的",
+    "example": {
+      "jp": "古い本です。",
+      "reading": "ふるいほんです。",
+      "zh": "舊書。"
+    }
+  },
+  {
+    "id": "n5-v106",
+    "level": "N5",
+    "word": "いい/良い",
+    "reading": "いい",
+    "pos": "い形容詞",
+    "meaning_zh": "好的",
+    "example": {
+      "jp": "いい天気です。",
+      "reading": "いいてんきです。",
+      "zh": "好天氣。"
+    }
+  },
+  {
+    "id": "n5-v107",
+    "level": "N5",
+    "word": "悪い",
+    "reading": "わるい",
+    "pos": "い形容詞",
+    "meaning_zh": "不好的",
+    "example": {
+      "jp": "天気が悪いです。",
+      "reading": "てんきがわるいです。",
+      "zh": "天氣不好。"
+    }
+  },
+  {
+    "id": "n5-v108",
+    "level": "N5",
+    "word": "高い",
+    "reading": "たかい",
+    "pos": "い形容詞",
+    "meaning_zh": "高的;貴的",
+    "example": {
+      "jp": "この靴は高いです。",
+      "reading": "このくつはたかいです。",
+      "zh": "這雙鞋很貴。"
+    }
+  },
+  {
+    "id": "n5-v109",
+    "level": "N5",
+    "word": "安い",
+    "reading": "やすい",
+    "pos": "い形容詞",
+    "meaning_zh": "便宜的",
+    "example": {
+      "jp": "安いレストランです。",
+      "reading": "やすいれすとらんです。",
+      "zh": "便宜的餐廳。"
+    }
+  },
+  {
+    "id": "n5-v110",
+    "level": "N5",
+    "word": "低い",
+    "reading": "ひくい",
+    "pos": "い形容詞",
+    "meaning_zh": "矮的;低的",
+    "example": {
+      "jp": "背が低いです。",
+      "reading": "せがひくいです。",
+      "zh": "個子矮。"
+    }
+  },
+  {
+    "id": "n5-v111",
+    "level": "N5",
+    "word": "長い",
+    "reading": "ながい",
+    "pos": "い形容詞",
+    "meaning_zh": "長的",
+    "example": {
+      "jp": "髪が長いです。",
+      "reading": "かみがながいです。",
+      "zh": "頭髮長。"
+    }
+  },
+  {
+    "id": "n5-v112",
+    "level": "N5",
+    "word": "短い",
+    "reading": "みじかい",
+    "pos": "い形容詞",
+    "meaning_zh": "短的",
+    "example": {
+      "jp": "時間が短いです。",
+      "reading": "じかんがみじかいです。",
+      "zh": "時間短。"
+    }
+  },
+  {
+    "id": "n5-v113",
+    "level": "N5",
+    "word": "多い",
+    "reading": "おおい",
+    "pos": "い形容詞",
+    "meaning_zh": "多的",
+    "example": {
+      "jp": "人が多いです。",
+      "reading": "ひとがおおいです。",
+      "zh": "人很多。"
+    }
+  },
+  {
+    "id": "n5-v114",
+    "level": "N5",
+    "word": "少ない",
+    "reading": "すくない",
+    "pos": "い形容詞",
+    "meaning_zh": "少的",
+    "example": {
+      "jp": "お金が少ないです。",
+      "reading": "おかねがすくないです。",
+      "zh": "錢很少。"
+    }
+  },
+  {
+    "id": "n5-v115",
+    "level": "N5",
+    "word": "暑い",
+    "reading": "あつい",
+    "pos": "い形容詞",
+    "meaning_zh": "熱的(天氣)",
+    "example": {
+      "jp": "今日は暑いです。",
+      "reading": "きょうはあついです。",
+      "zh": "今天很熱。"
+    }
+  },
+  {
+    "id": "n5-v116",
+    "level": "N5",
+    "word": "寒い",
+    "reading": "さむい",
+    "pos": "い形容詞",
+    "meaning_zh": "冷的(天氣)",
+    "example": {
+      "jp": "冬は寒いです。",
+      "reading": "ふゆはさむいです。",
+      "zh": "冬天很冷。"
+    }
+  },
+  {
+    "id": "n5-v117",
+    "level": "N5",
+    "word": "暖かい",
+    "reading": "あたたかい",
+    "pos": "い形容詞",
+    "meaning_zh": "溫暖的",
+    "example": {
+      "jp": "春は暖かいです。",
+      "reading": "はるはあたたかいです。",
+      "zh": "春天很溫暖。"
+    }
+  },
+  {
+    "id": "n5-v118",
+    "level": "N5",
+    "word": "涼しい",
+    "reading": "すずしい",
+    "pos": "い形容詞",
+    "meaning_zh": "涼爽的",
+    "example": {
+      "jp": "秋は涼しいです。",
+      "reading": "あきはすずしいです。",
+      "zh": "秋天很涼爽。"
+    }
+  },
+  {
+    "id": "n5-v119",
+    "level": "N5",
+    "word": "熱い",
+    "reading": "あつい",
+    "pos": "い形容詞",
+    "meaning_zh": "燙的",
+    "example": {
+      "jp": "お茶が熱いです。",
+      "reading": "おちゃがあついです。",
+      "zh": "茶很燙。"
+    }
+  },
+  {
+    "id": "n5-v120",
+    "level": "N5",
+    "word": "冷たい",
+    "reading": "つめたい",
+    "pos": "い形容詞",
+    "meaning_zh": "冰冷的",
+    "example": {
+      "jp": "水が冷たいです。",
+      "reading": "みずがつめたいです。",
+      "zh": "水很冰。"
+    }
+  },
+  {
+    "id": "n5-v121",
+    "level": "N5",
+    "word": "難しい",
+    "reading": "むずかしい",
+    "pos": "い形容詞",
+    "meaning_zh": "困難的",
+    "example": {
+      "jp": "試験は難しいです。",
+      "reading": "しけんはむずかしいです。",
+      "zh": "考試很難。"
+    }
+  },
+  {
+    "id": "n5-v122",
+    "level": "N5",
+    "word": "易しい",
+    "reading": "やさしい",
+    "pos": "い形容詞",
+    "meaning_zh": "簡單的",
+    "example": {
+      "jp": "問題は易しいです。",
+      "reading": "もんだいはやさしいです。",
+      "zh": "問題很簡單。"
+    }
+  },
+  {
+    "id": "n5-v123",
+    "level": "N5",
+    "word": "忙しい",
+    "reading": "いそがしい",
+    "pos": "い形容詞",
+    "meaning_zh": "忙碌的",
+    "example": {
+      "jp": "毎日忙しいです。",
+      "reading": "まいにちいそがしいです。",
+      "zh": "每天都很忙。"
+    }
+  },
+  {
+    "id": "n5-v124",
+    "level": "N5",
+    "word": "楽しい",
+    "reading": "たのしい",
+    "pos": "い形容詞",
+    "meaning_zh": "開心的",
+    "example": {
+      "jp": "旅行は楽しいです。",
+      "reading": "りょこうはたのしいです。",
+      "zh": "旅行很開心。"
+    }
+  },
+  {
+    "id": "n5-v125",
+    "level": "N5",
+    "word": "うれしい",
+    "reading": "うれしい",
+    "pos": "い形容詞",
+    "meaning_zh": "高興的",
+    "example": {
+      "jp": "会えてうれしいです。",
+      "reading": "あえてうれしいです。",
+      "zh": "能見到你很高興。"
+    }
+  },
+  {
+    "id": "n5-v126",
+    "level": "N5",
+    "word": "悲しい",
+    "reading": "かなしい",
+    "pos": "い形容詞",
+    "meaning_zh": "悲傷的",
+    "example": {
+      "jp": "映画は悲しいです。",
+      "reading": "えいがはかなしいです。",
+      "zh": "電影很悲傷。"
+    }
+  },
+  {
+    "id": "n5-v127",
+    "level": "N5",
+    "word": "おいしい",
+    "reading": "おいしい",
+    "pos": "い形容詞",
+    "meaning_zh": "好吃的",
+    "example": {
+      "jp": "料理はおいしいです。",
+      "reading": "りょうりはおいしいです。",
+      "zh": "料理很好吃。"
+    }
+  },
+  {
+    "id": "n5-v128",
+    "level": "N5",
+    "word": "まずい",
+    "reading": "まずい",
+    "pos": "い形容詞",
+    "meaning_zh": "難吃的",
+    "example": {
+      "jp": "この魚はまずいです。",
+      "reading": "このさかなはまずいです。",
+      "zh": "這條魚很難吃。"
+    }
+  },
+  {
+    "id": "n5-v129",
+    "level": "N5",
+    "word": "面白い",
+    "reading": "おもしろい",
+    "pos": "い形容詞",
+    "meaning_zh": "有趣的",
+    "example": {
+      "jp": "この本は面白いです。",
+      "reading": "このほんはおもしろいです。",
+      "zh": "這本書很有趣。"
+    }
+  },
+  {
+    "id": "n5-v130",
+    "level": "N5",
+    "word": "つまらない",
+    "reading": "つまらない",
+    "pos": "い形容詞",
+    "meaning_zh": "無聊的",
+    "example": {
+      "jp": "映画はつまらないです。",
+      "reading": "えいがはつまらないです。",
+      "zh": "電影很無聊。"
+    }
+  },
+  {
+    "id": "n5-v131",
+    "level": "N5",
+    "word": "速い",
+    "reading": "はやい",
+    "pos": "い形容詞",
+    "meaning_zh": "快的(速度)",
+    "example": {
+      "jp": "車が速いです。",
+      "reading": "くるまがはやいです。",
+      "zh": "車子很快。"
+    }
+  },
+  {
+    "id": "n5-v132",
+    "level": "N5",
+    "word": "早い",
+    "reading": "はやい",
+    "pos": "い形容詞",
+    "meaning_zh": "早的(時間)",
+    "example": {
+      "jp": "朝早いです。",
+      "reading": "あさはやいです。",
+      "zh": "早上很早。"
+    }
+  },
+  {
+    "id": "n5-v133",
+    "level": "N5",
+    "word": "遅い",
+    "reading": "おそい",
+    "pos": "い形容詞",
+    "meaning_zh": "慢的;晚的",
+    "example": {
+      "jp": "バスが遅いです。",
+      "reading": "ばすがおそいです。",
+      "zh": "公車很慢。"
+    }
+  },
+  {
+    "id": "n5-v134",
+    "level": "N5",
+    "word": "近い",
+    "reading": "ちかい",
+    "pos": "い形容詞",
+    "meaning_zh": "近的",
+    "example": {
+      "jp": "駅が近いです。",
+      "reading": "えきがちかいです。",
+      "zh": "車站很近。"
+    }
+  },
+  {
+    "id": "n5-v135",
+    "level": "N5",
+    "word": "遠い",
+    "reading": "とおい",
+    "pos": "い形容詞",
+    "meaning_zh": "遠的",
+    "example": {
+      "jp": "学校が遠いです。",
+      "reading": "がっこうがとおいです。",
+      "zh": "學校很遠。"
+    }
+  },
+  {
+    "id": "n5-v136",
+    "level": "N5",
+    "word": "重い",
+    "reading": "おもい",
+    "pos": "い形容詞",
+    "meaning_zh": "重的",
+    "example": {
+      "jp": "かばんが重いです。",
+      "reading": "かばんがおもいです。",
+      "zh": "包包很重。"
+    }
+  },
+  {
+    "id": "n5-v137",
+    "level": "N5",
+    "word": "軽い",
+    "reading": "かるい",
+    "pos": "い形容詞",
+    "meaning_zh": "輕的",
+    "example": {
+      "jp": "荷物が軽いです。",
+      "reading": "にもつがかるいです。",
+      "zh": "行李很輕。"
+    }
+  },
+  {
+    "id": "n5-v138",
+    "level": "N5",
+    "word": "強い",
+    "reading": "つよい",
+    "pos": "い形容詞",
+    "meaning_zh": "強壯的",
+    "example": {
+      "jp": "風が強いです。",
+      "reading": "かぜがつよいです。",
+      "zh": "風很強。"
+    }
+  },
+  {
+    "id": "n5-v139",
+    "level": "N5",
+    "word": "弱い",
+    "reading": "よわい",
+    "pos": "い形容詞",
+    "meaning_zh": "虛弱的",
+    "example": {
+      "jp": "体が弱いです。",
+      "reading": "からだがよわいです。",
+      "zh": "身體虛弱。"
+    }
+  },
+  {
+    "id": "n5-v140",
+    "level": "N5",
+    "word": "広い",
+    "reading": "ひろい",
+    "pos": "い形容詞",
+    "meaning_zh": "寬廣的",
+    "example": {
+      "jp": "部屋が広いです。",
+      "reading": "へやがひろいです。",
+      "zh": "房間很寬敞。"
+    }
+  },
+  {
+    "id": "n5-v141",
+    "level": "N5",
+    "word": "狭い",
+    "reading": "せまい",
+    "pos": "い形容詞",
+    "meaning_zh": "狹窄的",
+    "example": {
+      "jp": "道が狭いです。",
+      "reading": "みちがせまいです。",
+      "zh": "路很窄。"
+    }
+  },
+  {
+    "id": "n5-v142",
+    "level": "N5",
+    "word": "明るい",
+    "reading": "あかるい",
+    "pos": "い形容詞",
+    "meaning_zh": "明亮的",
+    "example": {
+      "jp": "部屋が明るいです。",
+      "reading": "へやがあかるいです。",
+      "zh": "房間很明亮。"
+    }
+  },
+  {
+    "id": "n5-v143",
+    "level": "N5",
+    "word": "暗い",
+    "reading": "くらい",
+    "pos": "い形容詞",
+    "meaning_zh": "黑暗的",
+    "example": {
+      "jp": "夜は暗いです。",
+      "reading": "よるはくらいです。",
+      "zh": "晚上很暗。"
+    }
+  },
+  {
+    "id": "n5-v144",
+    "level": "N5",
+    "word": "きれい",
+    "reading": "きれい",
+    "pos": "な形容詞",
+    "meaning_zh": "漂亮;乾淨",
+    "example": {
+      "jp": "花がきれいです。",
+      "reading": "はながきれいです。",
+      "zh": "花很漂亮。"
+    }
+  },
+  {
+    "id": "n5-v145",
+    "level": "N5",
+    "word": "かわいい",
+    "reading": "かわいい",
+    "pos": "い形容詞",
+    "meaning_zh": "可愛的",
+    "example": {
+      "jp": "猫がかわいいです。",
+      "reading": "ねこがかわいいです。",
+      "zh": "貓很可愛。"
+    }
+  },
+  {
+    "id": "n5-v146",
+    "level": "N5",
+    "word": "かっこいい",
+    "reading": "かっこいい",
+    "pos": "い形容詞",
+    "meaning_zh": "帥的",
+    "example": {
+      "jp": "かっこいい人です。",
+      "reading": "かっこいいひとです。",
+      "zh": "很帥的人。"
+    }
+  },
+  {
+    "id": "n5-v147",
+    "level": "N5",
+    "word": "若い",
+    "reading": "わかい",
+    "pos": "い形容詞",
+    "meaning_zh": "年輕的",
+    "example": {
+      "jp": "先生は若いです。",
+      "reading": "せんせいはわかいです。",
+      "zh": "老師很年輕。"
+    }
+  },
+  {
+    "id": "n5-v148",
+    "level": "N5",
+    "word": "甘い",
+    "reading": "あまい",
+    "pos": "い形容詞",
+    "meaning_zh": "甜的",
+    "example": {
+      "jp": "ケーキが甘いです。",
+      "reading": "けーきがあまいです。",
+      "zh": "蛋糕很甜。"
+    }
+  },
+  {
+    "id": "n5-v149",
+    "level": "N5",
+    "word": "辛い",
+    "reading": "からい",
+    "pos": "い形容詞",
+    "meaning_zh": "辣的",
+    "example": {
+      "jp": "カレーが辛いです。",
+      "reading": "かれーがからいです。",
+      "zh": "咖哩很辣。"
+    }
+  },
+  {
+    "id": "n5-v150",
+    "level": "N5",
+    "word": "痛い",
+    "reading": "いたい",
+    "pos": "い形容詞",
+    "meaning_zh": "痛的",
+    "example": {
+      "jp": "頭が痛いです。",
+      "reading": "あたまがいたいです。",
+      "zh": "頭很痛。"
+    }
+  },
+  {
+    "id": "n5-v151",
+    "level": "N5",
+    "word": "眠い",
+    "reading": "ねむい",
+    "pos": "い形容詞",
+    "meaning_zh": "想睡的",
+    "example": {
+      "jp": "とても眠いです。",
+      "reading": "とてもねむいです。",
+      "zh": "非常想睡。"
+    }
+  },
+  {
+    "id": "n5-v152",
+    "level": "N5",
+    "word": "欲しい",
+    "reading": "ほしい",
+    "pos": "い形容詞",
+    "meaning_zh": "想要的",
+    "example": {
+      "jp": "新しい靴が欲しいです。",
+      "reading": "あたらしいくつがほしいです。",
+      "zh": "想要新鞋子。"
+    }
+  },
+  {
+    "id": "n5-v153",
+    "level": "N5",
+    "word": "危ない",
+    "reading": "あぶない",
+    "pos": "い形容詞",
+    "meaning_zh": "危險的",
+    "example": {
+      "jp": "この道は危ないです。",
+      "reading": "このみちはあぶないです。",
+      "zh": "這條路很危險。"
+    }
+  },
+  {
+    "id": "n5-v154",
+    "level": "N5",
+    "word": "元気",
+    "reading": "げんき",
+    "pos": "な形容詞",
+    "meaning_zh": "有精神;健康",
+    "example": {
+      "jp": "元気ですか。",
+      "reading": "げんきですか。",
+      "zh": "你好嗎?"
+    }
+  },
+  {
+    "id": "n5-v155",
+    "level": "N5",
+    "word": "静か",
+    "reading": "しずか",
+    "pos": "な形容詞",
+    "meaning_zh": "安靜",
+    "example": {
+      "jp": "図書館は静かです。",
+      "reading": "としょかんはしずかです。",
+      "zh": "圖書館很安靜。"
+    }
+  },
+  {
+    "id": "n5-v156",
+    "level": "N5",
+    "word": "にぎやか",
+    "reading": "にぎやか",
+    "pos": "な形容詞",
+    "meaning_zh": "熱鬧",
+    "example": {
+      "jp": "町はにぎやかです。",
+      "reading": "まちはにぎやかです。",
+      "zh": "城鎮很熱鬧。"
+    }
+  },
+  {
+    "id": "n5-v157",
+    "level": "N5",
+    "word": "有名",
+    "reading": "ゆうめい",
+    "pos": "な形容詞",
+    "meaning_zh": "有名",
+    "example": {
+      "jp": "有名な歌手です。",
+      "reading": "ゆうめいなかしゅです。",
+      "zh": "有名的歌手。"
+    }
+  },
+  {
+    "id": "n5-v158",
+    "level": "N5",
+    "word": "親切",
+    "reading": "しんせつ",
+    "pos": "な形容詞",
+    "meaning_zh": "親切",
+    "example": {
+      "jp": "親切な人です。",
+      "reading": "しんせつなひとです。",
+      "zh": "親切的人。"
+    }
+  },
+  {
+    "id": "n5-v159",
+    "level": "N5",
+    "word": "便利",
+    "reading": "べんり",
+    "pos": "な形容詞",
+    "meaning_zh": "方便",
+    "example": {
+      "jp": "駅が近くて便利です。",
+      "reading": "えきがちかくてべんりです。",
+      "zh": "車站很近，很方便。"
+    }
+  },
+  {
+    "id": "n5-v160",
+    "level": "N5",
+    "word": "不便",
+    "reading": "ふべん",
+    "pos": "な形容詞",
+    "meaning_zh": "不方便",
+    "example": {
+      "jp": "交通が不便です。",
+      "reading": "こうつうがふべんです。",
+      "zh": "交通不方便。"
+    }
+  },
+  {
+    "id": "n5-v161",
+    "level": "N5",
+    "word": "上手",
+    "reading": "じょうず",
+    "pos": "な形容詞",
+    "meaning_zh": "擅長",
+    "example": {
+      "jp": "料理が上手です。",
+      "reading": "りょうりがじょうずです。",
+      "zh": "很擅長做菜。"
+    }
+  },
+  {
+    "id": "n5-v162",
+    "level": "N5",
+    "word": "下手",
+    "reading": "へた",
+    "pos": "な形容詞",
+    "meaning_zh": "不擅長",
+    "example": {
+      "jp": "歌が下手です。",
+      "reading": "うたがへたです。",
+      "zh": "唱歌不擅長。"
+    }
+  },
+  {
+    "id": "n5-v163",
+    "level": "N5",
+    "word": "好き",
+    "reading": "すき",
+    "pos": "な形容詞",
+    "meaning_zh": "喜歡",
+    "example": {
+      "jp": "犬が好きです。",
+      "reading": "いぬがすきです。",
+      "zh": "喜歡狗。"
+    }
+  },
+  {
+    "id": "n5-v164",
+    "level": "N5",
+    "word": "嫌い",
+    "reading": "きらい",
+    "pos": "な形容詞",
+    "meaning_zh": "討厭",
+    "example": {
+      "jp": "野菜が嫌いです。",
+      "reading": "やさいがきらいです。",
+      "zh": "討厭蔬菜。"
+    }
+  },
+  {
+    "id": "n5-v165",
+    "level": "N5",
+    "word": "大好き",
+    "reading": "だいすき",
+    "pos": "な形容詞",
+    "meaning_zh": "最喜歡",
+    "example": {
+      "jp": "音楽が大好きです。",
+      "reading": "おんがくがだいすきです。",
+      "zh": "最喜歡音樂。"
+    }
+  },
+  {
+    "id": "n5-v166",
+    "level": "N5",
+    "word": "暇",
+    "reading": "ひま",
+    "pos": "な形容詞",
+    "meaning_zh": "空閒",
+    "example": {
+      "jp": "今日は暇です。",
+      "reading": "きょうはひまです。",
+      "zh": "今天有空。"
+    }
+  },
+  {
+    "id": "n5-v167",
+    "level": "N5",
+    "word": "大変",
+    "reading": "たいへん",
+    "pos": "な形容詞",
+    "meaning_zh": "辛苦;糟糕",
+    "example": {
+      "jp": "仕事が大変です。",
+      "reading": "しごとがたいへんです。",
+      "zh": "工作很辛苦。"
+    }
+  },
+  {
+    "id": "n5-v168",
+    "level": "N5",
+    "word": "大丈夫",
+    "reading": "だいじょうぶ",
+    "pos": "な形容詞",
+    "meaning_zh": "沒關係;沒問題",
+    "example": {
+      "jp": "大丈夫ですか。",
+      "reading": "だいじょうぶですか。",
+      "zh": "沒事吧?"
+    }
+  },
+  {
+    "id": "n5-v169",
+    "level": "N5",
+    "word": "必要",
+    "reading": "ひつよう",
+    "pos": "な形容詞",
+    "meaning_zh": "必要",
+    "example": {
+      "jp": "勉強が必要です。",
+      "reading": "べんきょうがひつようです。",
+      "zh": "需要學習。"
+    }
+  },
+  {
+    "id": "n5-v170",
+    "level": "N5",
+    "word": "簡単",
+    "reading": "かんたん",
+    "pos": "な形容詞",
+    "meaning_zh": "簡單",
+    "example": {
+      "jp": "この問題は簡単です。",
+      "reading": "このもんだいはかんたんです。",
+      "zh": "這個問題很簡單。"
+    }
+  },
+  {
+    "id": "n5-v171",
+    "level": "N5",
+    "word": "複雑",
+    "reading": "ふくざつ",
+    "pos": "な形容詞",
+    "meaning_zh": "複雜",
+    "example": {
+      "jp": "話が複雑です。",
+      "reading": "はなしがふくざつです。",
+      "zh": "故事很複雜。"
+    }
+  },
+  {
+    "id": "n5-v172",
+    "level": "N5",
+    "word": "同じ",
+    "reading": "おなじ",
+    "pos": "な形容詞",
+    "meaning_zh": "相同",
+    "example": {
+      "jp": "同じ本です。",
+      "reading": "おなじほんです。",
+      "zh": "相同的書。"
+    }
+  },
+  {
+    "id": "n5-v173",
+    "level": "N5",
+    "word": "特別",
+    "reading": "とくべつ",
+    "pos": "な形容詞",
+    "meaning_zh": "特別",
+    "example": {
+      "jp": "特別な日です。",
+      "reading": "とくべつなひです。",
+      "zh": "特別的日子。"
+    }
+  },
+  {
+    "id": "n5-v174",
+    "level": "N5",
+    "word": "色々",
+    "reading": "いろいろ",
+    "pos": "な形容詞",
+    "meaning_zh": "各式各樣",
+    "example": {
+      "jp": "色々な食べ物があります。",
+      "reading": "いろいろなたべものがあります。",
+      "zh": "有各式各樣的食物。"
+    }
+  },
+  {
+    "id": "n5-v175",
+    "level": "N5",
+    "word": "丈夫",
+    "reading": "じょうぶ",
+    "pos": "な形容詞",
+    "meaning_zh": "堅固;健康",
+    "example": {
+      "jp": "丈夫な靴です。",
+      "reading": "じょうぶなくつです。",
+      "zh": "堅固的鞋子。"
+    }
+  },
+  {
+    "id": "n5-v176",
+    "level": "N5",
+    "word": "残念",
+    "reading": "ざんねん",
+    "pos": "な形容詞",
+    "meaning_zh": "遺憾",
+    "example": {
+      "jp": "残念ですね。",
+      "reading": "ざんねんですね。",
+      "zh": "真遺憾呢。"
+    }
+  },
+  {
+    "id": "n5-v177",
+    "level": "N5",
+    "word": "立派",
+    "reading": "りっぱ",
+    "pos": "な形容詞",
+    "meaning_zh": "出色;壯觀",
+    "example": {
+      "jp": "立派な建物です。",
+      "reading": "りっぱなたてものです。",
+      "zh": "壯觀的建築。"
+    }
+  },
+  {
+    "id": "n5-v178",
+    "level": "N5",
+    "word": "今日",
+    "reading": "きょう",
+    "pos": "名詞",
+    "meaning_zh": "今天",
+    "example": {
+      "jp": "今日は晴れです。",
+      "reading": "きょうははれです。",
+      "zh": "今天晴天。"
+    }
+  },
+  {
+    "id": "n5-v179",
+    "level": "N5",
+    "word": "明日",
+    "reading": "あした",
+    "pos": "名詞",
+    "meaning_zh": "明天",
+    "example": {
+      "jp": "明日学校へ行きます。",
+      "reading": "あしたがっこうへいきます。",
+      "zh": "明天去學校。"
+    }
+  },
+  {
+    "id": "n5-v180",
+    "level": "N5",
+    "word": "昨日",
+    "reading": "きのう",
+    "pos": "名詞",
+    "meaning_zh": "昨天",
+    "example": {
+      "jp": "昨日雨でした。",
+      "reading": "きのうあめでした。",
+      "zh": "昨天下雨。"
+    }
+  },
+  {
+    "id": "n5-v181",
+    "level": "N5",
+    "word": "今",
+    "reading": "いま",
+    "pos": "名詞",
+    "meaning_zh": "現在",
+    "example": {
+      "jp": "今何時ですか。",
+      "reading": "いまなんじですか。",
+      "zh": "現在幾點?"
+    }
+  },
+  {
+    "id": "n5-v182",
+    "level": "N5",
+    "word": "今朝",
+    "reading": "けさ",
+    "pos": "名詞",
+    "meaning_zh": "今天早上",
+    "example": {
+      "jp": "今朝早く起きました。",
+      "reading": "けさはやくおきました。",
+      "zh": "今天早上很早起床。"
+    }
+  },
+  {
+    "id": "n5-v183",
+    "level": "N5",
+    "word": "今晩",
+    "reading": "こんばん",
+    "pos": "名詞",
+    "meaning_zh": "今晚",
+    "example": {
+      "jp": "今晩何を食べますか。",
+      "reading": "こんばんなにをたべますか。",
+      "zh": "今晚要吃什麼?"
+    }
+  },
+  {
+    "id": "n5-v184",
+    "level": "N5",
+    "word": "今週",
+    "reading": "こんしゅう",
+    "pos": "名詞",
+    "meaning_zh": "這週",
+    "example": {
+      "jp": "今週忙しいです。",
+      "reading": "こんしゅういそがしいです。",
+      "zh": "這週很忙。"
+    }
+  },
+  {
+    "id": "n5-v185",
+    "level": "N5",
+    "word": "来週",
+    "reading": "らいしゅう",
+    "pos": "名詞",
+    "meaning_zh": "下週",
+    "example": {
+      "jp": "来週会いましょう。",
+      "reading": "らいしゅうあいましょう。",
+      "zh": "下週見面吧。"
+    }
+  },
+  {
+    "id": "n5-v186",
+    "level": "N5",
+    "word": "先週",
+    "reading": "せんしゅう",
+    "pos": "名詞",
+    "meaning_zh": "上週",
+    "example": {
+      "jp": "先週旅行しました。",
+      "reading": "せんしゅうりょこうしました。",
+      "zh": "上週去旅行了。"
+    }
+  },
+  {
+    "id": "n5-v187",
+    "level": "N5",
+    "word": "今月",
+    "reading": "こんげつ",
+    "pos": "名詞",
+    "meaning_zh": "這個月",
+    "example": {
+      "jp": "今月忙しいです。",
+      "reading": "こんげついそがしいです。",
+      "zh": "這個月很忙。"
+    }
+  },
+  {
+    "id": "n5-v188",
+    "level": "N5",
+    "word": "来月",
+    "reading": "らいげつ",
+    "pos": "名詞",
+    "meaning_zh": "下個月",
+    "example": {
+      "jp": "来月誕生日です。",
+      "reading": "らいげつたんじょうびです。",
+      "zh": "下個月是生日。"
+    }
+  },
+  {
+    "id": "n5-v189",
+    "level": "N5",
+    "word": "先月",
+    "reading": "せんげつ",
+    "pos": "名詞",
+    "meaning_zh": "上個月",
+    "example": {
+      "jp": "先月結婚しました。",
+      "reading": "せんげつけっこんしました。",
+      "zh": "上個月結婚了。"
+    }
+  },
+  {
+    "id": "n5-v190",
+    "level": "N5",
+    "word": "今年",
+    "reading": "ことし",
+    "pos": "名詞",
+    "meaning_zh": "今年",
+    "example": {
+      "jp": "今年二十歳です。",
+      "reading": "ことしはたちです。",
+      "zh": "今年20歲。"
+    }
+  },
+  {
+    "id": "n5-v191",
+    "level": "N5",
+    "word": "来年",
+    "reading": "らいねん",
+    "pos": "名詞",
+    "meaning_zh": "明年",
+    "example": {
+      "jp": "来年日本へ行きます。",
+      "reading": "らいねんにほんへいきます。",
+      "zh": "明年要去日本。"
+    }
+  },
+  {
+    "id": "n5-v192",
+    "level": "N5",
+    "word": "去年",
+    "reading": "きょねん",
+    "pos": "名詞",
+    "meaning_zh": "去年",
+    "example": {
+      "jp": "去年結婚しました。",
+      "reading": "きょねんけっこんしました。",
+      "zh": "去年結婚了。"
+    }
+  },
+  {
+    "id": "n5-v193",
+    "level": "N5",
+    "word": "毎日",
+    "reading": "まいにち",
+    "pos": "名詞",
+    "meaning_zh": "每天",
+    "example": {
+      "jp": "毎日勉強します。",
+      "reading": "まいにちべんきょうします。",
+      "zh": "每天學習。"
+    }
+  },
+  {
+    "id": "n5-v194",
+    "level": "N5",
+    "word": "毎朝",
+    "reading": "まいあさ",
+    "pos": "名詞",
+    "meaning_zh": "每天早上",
+    "example": {
+      "jp": "毎朝散歩します。",
+      "reading": "まいあささんぽします。",
+      "zh": "每天早上散步。"
+    }
+  },
+  {
+    "id": "n5-v195",
+    "level": "N5",
+    "word": "毎晩",
+    "reading": "まいばん",
+    "pos": "名詞",
+    "meaning_zh": "每天晚上",
+    "example": {
+      "jp": "毎晩本を読みます。",
+      "reading": "まいばんほんをよみます。",
+      "zh": "每天晚上讀書。"
+    }
+  },
+  {
+    "id": "n5-v196",
+    "level": "N5",
+    "word": "毎週",
+    "reading": "まいしゅう",
+    "pos": "名詞",
+    "meaning_zh": "每週",
+    "example": {
+      "jp": "毎週日曜日に休みます。",
+      "reading": "まいしゅうにちようびにやすみます。",
+      "zh": "每週日休息。"
+    }
+  },
+  {
+    "id": "n5-v197",
+    "level": "N5",
+    "word": "毎月",
+    "reading": "まいつき",
+    "pos": "名詞",
+    "meaning_zh": "每個月",
+    "example": {
+      "jp": "毎月本を買います。",
+      "reading": "まいつきほんをかいます。",
+      "zh": "每個月買書。"
+    }
+  },
+  {
+    "id": "n5-v198",
+    "level": "N5",
+    "word": "毎年",
+    "reading": "まいとし",
+    "pos": "名詞",
+    "meaning_zh": "每年",
+    "example": {
+      "jp": "毎年旅行します。",
+      "reading": "まいとしりょこうします。",
+      "zh": "每年去旅行。"
+    }
+  },
+  {
+    "id": "n5-v199",
+    "level": "N5",
+    "word": "午前",
+    "reading": "ごぜん",
+    "pos": "名詞",
+    "meaning_zh": "上午",
+    "example": {
+      "jp": "午前九時に会います。",
+      "reading": "ごぜんくじにあいます。",
+      "zh": "上午九點見面。"
+    }
+  },
+  {
+    "id": "n5-v200",
+    "level": "N5",
+    "word": "午後",
+    "reading": "ごご",
+    "pos": "名詞",
+    "meaning_zh": "下午",
+    "example": {
+      "jp": "午後三時に帰ります。",
+      "reading": "ごごさんじにかえります。",
+      "zh": "下午三點回家。"
+    }
+  },
+  {
+    "id": "n5-v201",
+    "level": "N5",
+    "word": "朝",
+    "reading": "あさ",
+    "pos": "名詞",
+    "meaning_zh": "早上",
+    "example": {
+      "jp": "朝ご飯を食べます。",
+      "reading": "あさごはんをたべます。",
+      "zh": "吃早餐。"
+    }
+  },
+  {
+    "id": "n5-v202",
+    "level": "N5",
+    "word": "昼",
+    "reading": "ひる",
+    "pos": "名詞",
+    "meaning_zh": "中午",
+    "example": {
+      "jp": "昼に会いましょう。",
+      "reading": "ひるにあいましょう。",
+      "zh": "中午見面吧。"
+    }
+  },
+  {
+    "id": "n5-v203",
+    "level": "N5",
+    "word": "夜",
+    "reading": "よる",
+    "pos": "名詞",
+    "meaning_zh": "晚上",
+    "example": {
+      "jp": "夜遅く寝ます。",
+      "reading": "よるおそくねます。",
+      "zh": "晚上很晚睡。"
+    }
+  },
+  {
+    "id": "n5-v204",
+    "level": "N5",
+    "word": "晩",
+    "reading": "ばん",
+    "pos": "名詞",
+    "meaning_zh": "晚上",
+    "example": {
+      "jp": "今晩は晩ご飯を作ります。",
+      "reading": "こんばんはばんごはんをつくります。",
+      "zh": "今晚做晚餐。"
+    }
+  },
+  {
+    "id": "n5-v205",
+    "level": "N5",
+    "word": "時間",
+    "reading": "じかん",
+    "pos": "名詞",
+    "meaning_zh": "時間",
+    "example": {
+      "jp": "時間がありません。",
+      "reading": "じかんがありません。",
+      "zh": "沒有時間。"
+    }
+  },
+  {
+    "id": "n5-v206",
+    "level": "N5",
+    "word": "週間",
+    "reading": "しゅうかん",
+    "pos": "名詞",
+    "meaning_zh": "星期(期間)",
+    "example": {
+      "jp": "一週間旅行します。",
+      "reading": "いっしゅうかんりょこうします。",
+      "zh": "旅行一週。"
+    }
+  },
+  {
+    "id": "n5-v207",
+    "level": "N5",
+    "word": "月曜日",
+    "reading": "げつようび",
+    "pos": "名詞",
+    "meaning_zh": "星期一",
+    "example": {
+      "jp": "月曜日から働きます。",
+      "reading": "げつようびからはたらきます。",
+      "zh": "從星期一開始工作。"
+    }
+  },
+  {
+    "id": "n5-v208",
+    "level": "N5",
+    "word": "火曜日",
+    "reading": "かようび",
+    "pos": "名詞",
+    "meaning_zh": "星期二",
+    "example": {
+      "jp": "火曜日に会います。",
+      "reading": "かようびにあいます。",
+      "zh": "星期二見面。"
+    }
+  },
+  {
+    "id": "n5-v209",
+    "level": "N5",
+    "word": "水曜日",
+    "reading": "すいようび",
+    "pos": "名詞",
+    "meaning_zh": "星期三",
+    "example": {
+      "jp": "水曜日は休みです。",
+      "reading": "すいようびはやすみです。",
+      "zh": "星期三休息。"
+    }
+  },
+  {
+    "id": "n5-v210",
+    "level": "N5",
+    "word": "木曜日",
+    "reading": "もくようび",
+    "pos": "名詞",
+    "meaning_zh": "星期四",
+    "example": {
+      "jp": "木曜日に試験があります。",
+      "reading": "もくようびにしけんがあります。",
+      "zh": "星期四有考試。"
+    }
+  },
+  {
+    "id": "n5-v211",
+    "level": "N5",
+    "word": "金曜日",
+    "reading": "きんようび",
+    "pos": "名詞",
+    "meaning_zh": "星期五",
+    "example": {
+      "jp": "金曜日にパーティーがあります。",
+      "reading": "きんようびにぱーてぃーがあります。",
+      "zh": "星期五有派對。"
+    }
+  },
+  {
+    "id": "n5-v212",
+    "level": "N5",
+    "word": "土曜日",
+    "reading": "どようび",
+    "pos": "名詞",
+    "meaning_zh": "星期六",
+    "example": {
+      "jp": "土曜日に映画を見ます。",
+      "reading": "どようびにえいがをみます。",
+      "zh": "星期六看電影。"
+    }
+  },
+  {
+    "id": "n5-v213",
+    "level": "N5",
+    "word": "日曜日",
+    "reading": "にちようび",
+    "pos": "名詞",
+    "meaning_zh": "星期日",
+    "example": {
+      "jp": "日曜日は休みます。",
+      "reading": "にちようびはやすみます。",
+      "zh": "星期日休息。"
+    }
+  },
+  {
+    "id": "n5-v214",
+    "level": "N5",
+    "word": "何時",
+    "reading": "なんじ",
+    "pos": "名詞",
+    "meaning_zh": "幾點",
+    "example": {
+      "jp": "何時に起きますか。",
+      "reading": "なんじにおきますか。",
+      "zh": "幾點起床?"
+    }
+  },
+  {
+    "id": "n5-v215",
+    "level": "N5",
+    "word": "何曜日",
+    "reading": "なんようび",
+    "pos": "名詞",
+    "meaning_zh": "星期幾",
+    "example": {
+      "jp": "今日は何曜日ですか。",
+      "reading": "きょうはなんようびですか。",
+      "zh": "今天是星期幾?"
+    }
+  },
+  {
+    "id": "n5-v216",
+    "level": "N5",
+    "word": "誕生日",
+    "reading": "たんじょうび",
+    "pos": "名詞",
+    "meaning_zh": "生日",
+    "example": {
+      "jp": "誕生日はいつですか。",
+      "reading": "たんじょうびはいつですか。",
+      "zh": "生日是什麼時候?"
+    }
+  },
+  {
+    "id": "n5-v217",
+    "level": "N5",
+    "word": "休み",
+    "reading": "やすみ",
+    "pos": "名詞",
+    "meaning_zh": "休假",
+    "example": {
+      "jp": "夏休みは楽しいです。",
+      "reading": "なつやすみはたのしいです。",
+      "zh": "暑假很開心。"
+    }
+  },
+  {
+    "id": "n5-v218",
+    "level": "N5",
+    "word": "家族",
+    "reading": "かぞく",
+    "pos": "名詞",
+    "meaning_zh": "家人",
+    "example": {
+      "jp": "家族は四人です。",
+      "reading": "かぞくはよにんです。",
+      "zh": "家人有四個人。"
+    }
+  },
+  {
+    "id": "n5-v219",
+    "level": "N5",
+    "word": "父",
+    "reading": "ちち",
+    "pos": "名詞",
+    "meaning_zh": "家父(自稱)",
+    "example": {
+      "jp": "父は医者です。",
+      "reading": "ちちはいしゃです。",
+      "zh": "家父是醫生。"
+    }
+  },
+  {
+    "id": "n5-v220",
+    "level": "N5",
+    "word": "母",
+    "reading": "はは",
+    "pos": "名詞",
+    "meaning_zh": "家母(自稱)",
+    "example": {
+      "jp": "母は先生です。",
+      "reading": "はははせんせいです。",
+      "zh": "家母是老師。"
+    }
+  },
+  {
+    "id": "n5-v221",
+    "level": "N5",
+    "word": "お父さん",
+    "reading": "おとうさん",
+    "pos": "名詞",
+    "meaning_zh": "爸爸(尊稱)",
+    "example": {
+      "jp": "お父さんは元気ですか。",
+      "reading": "おとうさんはげんきですか。",
+      "zh": "令尊好嗎?"
+    }
+  },
+  {
+    "id": "n5-v222",
+    "level": "N5",
+    "word": "お母さん",
+    "reading": "おかあさん",
+    "pos": "名詞",
+    "meaning_zh": "媽媽(尊稱)",
+    "example": {
+      "jp": "お母さんは料理が上手です。",
+      "reading": "おかあさんはりょうりがじょうずです。",
+      "zh": "令堂很會做菜。"
+    }
+  },
+  {
+    "id": "n5-v223",
+    "level": "N5",
+    "word": "兄",
+    "reading": "あに",
+    "pos": "名詞",
+    "meaning_zh": "家兄(自稱)",
+    "example": {
+      "jp": "兄は大学生です。",
+      "reading": "あにはだいがくせいです。",
+      "zh": "家兄是大學生。"
+    }
+  },
+  {
+    "id": "n5-v224",
+    "level": "N5",
+    "word": "姉",
+    "reading": "あね",
+    "pos": "名詞",
+    "meaning_zh": "家姊(自稱)",
+    "example": {
+      "jp": "姉は会社員です。",
+      "reading": "あねはかいしゃいんです。",
+      "zh": "家姊是上班族。"
+    }
+  },
+  {
+    "id": "n5-v225",
+    "level": "N5",
+    "word": "弟",
+    "reading": "おとうと",
+    "pos": "名詞",
+    "meaning_zh": "弟弟",
+    "example": {
+      "jp": "弟は高校生です。",
+      "reading": "おとうとはこうこうせいです。",
+      "zh": "弟弟是高中生。"
+    }
+  },
+  {
+    "id": "n5-v226",
+    "level": "N5",
+    "word": "妹",
+    "reading": "いもうと",
+    "pos": "名詞",
+    "meaning_zh": "妹妹",
+    "example": {
+      "jp": "妹は中学生です。",
+      "reading": "いもうとはちゅうがくせいです。",
+      "zh": "妹妹是國中生。"
+    }
+  },
+  {
+    "id": "n5-v227",
+    "level": "N5",
+    "word": "お兄さん",
+    "reading": "おにいさん",
+    "pos": "名詞",
+    "meaning_zh": "哥哥(尊稱)",
+    "example": {
+      "jp": "お兄さんは背が高いです。",
+      "reading": "おにいさんはせがたかいです。",
+      "zh": "令兄個子很高。"
+    }
+  },
+  {
+    "id": "n5-v228",
+    "level": "N5",
+    "word": "お姉さん",
+    "reading": "おねえさん",
+    "pos": "名詞",
+    "meaning_zh": "姊姊(尊稱)",
+    "example": {
+      "jp": "お姉さんはきれいです。",
+      "reading": "おねえさんはきれいです。",
+      "zh": "令姊很漂亮。"
+    }
+  },
+  {
+    "id": "n5-v229",
+    "level": "N5",
+    "word": "おじいさん",
+    "reading": "おじいさん",
+    "pos": "名詞",
+    "meaning_zh": "爺爺;老爺爺",
+    "example": {
+      "jp": "おじいさんは元気です。",
+      "reading": "おじいさんはげんきです。",
+      "zh": "爺爺很硬朗。"
+    }
+  },
+  {
+    "id": "n5-v230",
+    "level": "N5",
+    "word": "おばあさん",
+    "reading": "おばあさん",
+    "pos": "名詞",
+    "meaning_zh": "奶奶;老奶奶",
+    "example": {
+      "jp": "おばあさんは優しいです。",
+      "reading": "おばあさんはやさしいです。",
+      "zh": "奶奶很溫柔。"
+    }
+  },
+  {
+    "id": "n5-v231",
+    "level": "N5",
+    "word": "両親",
+    "reading": "りょうしん",
+    "pos": "名詞",
+    "meaning_zh": "雙親",
+    "example": {
+      "jp": "両親と住んでいます。",
+      "reading": "りょうしんとすんでいます。",
+      "zh": "跟父母住在一起。"
+    }
+  },
+  {
+    "id": "n5-v232",
+    "level": "N5",
+    "word": "兄弟",
+    "reading": "きょうだい",
+    "pos": "名詞",
+    "meaning_zh": "兄弟姊妹",
+    "example": {
+      "jp": "兄弟は三人います。",
+      "reading": "きょうだいはさんにんいます。",
+      "zh": "有三個兄弟姊妹。"
+    }
+  },
+  {
+    "id": "n5-v233",
+    "level": "N5",
+    "word": "子供",
+    "reading": "こども",
+    "pos": "名詞",
+    "meaning_zh": "小孩",
+    "example": {
+      "jp": "子供が二人います。",
+      "reading": "こどもがふたりいます。",
+      "zh": "有兩個小孩。"
+    }
+  },
+  {
+    "id": "n5-v234",
+    "level": "N5",
+    "word": "赤ちゃん",
+    "reading": "あかちゃん",
+    "pos": "名詞",
+    "meaning_zh": "嬰兒",
+    "example": {
+      "jp": "赤ちゃんがかわいいです。",
+      "reading": "あかちゃんがかわいいです。",
+      "zh": "嬰兒很可愛。"
+    }
+  },
+  {
+    "id": "n5-v235",
+    "level": "N5",
+    "word": "夫",
+    "reading": "おっと",
+    "pos": "名詞",
+    "meaning_zh": "丈夫",
+    "example": {
+      "jp": "夫は会社員です。",
+      "reading": "おっとはかいしゃいんです。",
+      "zh": "丈夫是上班族。"
+    }
+  },
+  {
+    "id": "n5-v236",
+    "level": "N5",
+    "word": "妻",
+    "reading": "つま",
+    "pos": "名詞",
+    "meaning_zh": "妻子",
+    "example": {
+      "jp": "妻は看護師です。",
+      "reading": "つまはかんごしです。",
+      "zh": "妻子是護士。"
+    }
+  },
+  {
+    "id": "n5-v237",
+    "level": "N5",
+    "word": "おじさん",
+    "reading": "おじさん",
+    "pos": "名詞",
+    "meaning_zh": "叔叔;伯伯",
+    "example": {
+      "jp": "おじさんは親切です。",
+      "reading": "おじさんはしんせつです。",
+      "zh": "叔叔很親切。"
+    }
+  },
+  {
+    "id": "n5-v238",
+    "level": "N5",
+    "word": "おばさん",
+    "reading": "おばさん",
+    "pos": "名詞",
+    "meaning_zh": "阿姨;伯母",
+    "example": {
+      "jp": "おばさんはよく笑います。",
+      "reading": "おばさんはよくわらいます。",
+      "zh": "阿姨常常笑。"
+    }
+  },
+  {
+    "id": "n5-v239",
+    "level": "N5",
+    "word": "ご飯",
+    "reading": "ごはん",
+    "pos": "名詞",
+    "meaning_zh": "飯;餐",
+    "example": {
+      "jp": "ご飯を食べます。",
+      "reading": "ごはんをたべます。",
+      "zh": "吃飯。"
+    }
+  },
+  {
+    "id": "n5-v240",
+    "level": "N5",
+    "word": "パン",
+    "reading": "パン",
+    "pos": "名詞",
+    "meaning_zh": "麵包",
+    "example": {
+      "jp": "パンを買います。",
+      "reading": "ぱんをかいます。",
+      "zh": "買麵包。"
+    }
+  },
+  {
+    "id": "n5-v241",
+    "level": "N5",
+    "word": "水",
+    "reading": "みず",
+    "pos": "名詞",
+    "meaning_zh": "水",
+    "example": {
+      "jp": "水を飲みます。",
+      "reading": "みずをのみます。",
+      "zh": "喝水。"
+    }
+  },
+  {
+    "id": "n5-v242",
+    "level": "N5",
+    "word": "お茶",
+    "reading": "おちゃ",
+    "pos": "名詞",
+    "meaning_zh": "茶",
+    "example": {
+      "jp": "お茶を飲みます。",
+      "reading": "おちゃをのみます。",
+      "zh": "喝茶。"
+    }
+  },
+  {
+    "id": "n5-v243",
+    "level": "N5",
+    "word": "コーヒー",
+    "reading": "コーヒー",
+    "pos": "名詞",
+    "meaning_zh": "咖啡",
+    "example": {
+      "jp": "コーヒーを飲みます。",
+      "reading": "こーひーをのみます。",
+      "zh": "喝咖啡。"
+    }
+  },
+  {
+    "id": "n5-v244",
+    "level": "N5",
+    "word": "牛乳",
+    "reading": "ぎゅうにゅう",
+    "pos": "名詞",
+    "meaning_zh": "牛奶",
+    "example": {
+      "jp": "牛乳を飲みます。",
+      "reading": "ぎゅうにゅうをのみます。",
+      "zh": "喝牛奶。"
+    }
+  },
+  {
+    "id": "n5-v245",
+    "level": "N5",
+    "word": "卵",
+    "reading": "たまご",
+    "pos": "名詞",
+    "meaning_zh": "雞蛋",
+    "example": {
+      "jp": "卵を食べます。",
+      "reading": "たまごをたべます。",
+      "zh": "吃雞蛋。"
+    }
+  },
+  {
+    "id": "n5-v246",
+    "level": "N5",
+    "word": "肉",
+    "reading": "にく",
+    "pos": "名詞",
+    "meaning_zh": "肉",
+    "example": {
+      "jp": "肉が好きです。",
+      "reading": "にくがすきです。",
+      "zh": "喜歡肉。"
+    }
+  },
+  {
+    "id": "n5-v247",
+    "level": "N5",
+    "word": "魚",
+    "reading": "さかな",
+    "pos": "名詞",
+    "meaning_zh": "魚",
+    "example": {
+      "jp": "魚を食べます。",
+      "reading": "さかなをたべます。",
+      "zh": "吃魚。"
+    }
+  },
+  {
+    "id": "n5-v248",
+    "level": "N5",
+    "word": "野菜",
+    "reading": "やさい",
+    "pos": "名詞",
+    "meaning_zh": "蔬菜",
+    "example": {
+      "jp": "野菜を食べます。",
+      "reading": "やさいをたべます。",
+      "zh": "吃蔬菜。"
+    }
+  },
+  {
+    "id": "n5-v249",
+    "level": "N5",
+    "word": "果物",
+    "reading": "くだもの",
+    "pos": "名詞",
+    "meaning_zh": "水果",
+    "example": {
+      "jp": "果物が好きです。",
+      "reading": "くだものがすきです。",
+      "zh": "喜歡水果。"
+    }
+  },
+  {
+    "id": "n5-v250",
+    "level": "N5",
+    "word": "りんご",
+    "reading": "りんご",
+    "pos": "名詞",
+    "meaning_zh": "蘋果",
+    "example": {
+      "jp": "りんごを食べます。",
+      "reading": "りんごをたべます。",
+      "zh": "吃蘋果。"
+    }
+  },
+  {
+    "id": "n5-v251",
+    "level": "N5",
+    "word": "みかん",
+    "reading": "みかん",
+    "pos": "名詞",
+    "meaning_zh": "橘子",
+    "example": {
+      "jp": "みかんは甘いです。",
+      "reading": "みかんはあまいです。",
+      "zh": "橘子很甜。"
+    }
+  },
+  {
+    "id": "n5-v252",
+    "level": "N5",
+    "word": "お菓子",
+    "reading": "おかし",
+    "pos": "名詞",
+    "meaning_zh": "點心",
+    "example": {
+      "jp": "お菓子を食べます。",
+      "reading": "おかしをたべます。",
+      "zh": "吃點心。"
+    }
+  },
+  {
+    "id": "n5-v253",
+    "level": "N5",
+    "word": "塩",
+    "reading": "しお",
+    "pos": "名詞",
+    "meaning_zh": "鹽",
+    "example": {
+      "jp": "塩を入れます。",
+      "reading": "しおをいれます。",
+      "zh": "放鹽。"
+    }
+  },
+  {
+    "id": "n5-v254",
+    "level": "N5",
+    "word": "砂糖",
+    "reading": "さとう",
+    "pos": "名詞",
+    "meaning_zh": "糖",
+    "example": {
+      "jp": "砂糖を入れます。",
+      "reading": "さとうをいれます。",
+      "zh": "放糖。"
+    }
+  },
+  {
+    "id": "n5-v255",
+    "level": "N5",
+    "word": "料理",
+    "reading": "りょうり",
+    "pos": "名詞",
+    "meaning_zh": "料理",
+    "example": {
+      "jp": "日本料理が好きです。",
+      "reading": "にほんりょうりがすきです。",
+      "zh": "喜歡日本料理。"
+    }
+  },
+  {
+    "id": "n5-v256",
+    "level": "N5",
+    "word": "朝ご飯",
+    "reading": "あさごはん",
+    "pos": "名詞",
+    "meaning_zh": "早餐",
+    "example": {
+      "jp": "朝ご飯を食べます。",
+      "reading": "あさごはんをたべます。",
+      "zh": "吃早餐。"
+    }
+  },
+  {
+    "id": "n5-v257",
+    "level": "N5",
+    "word": "昼ご飯",
+    "reading": "ひるごはん",
+    "pos": "名詞",
+    "meaning_zh": "午餐",
+    "example": {
+      "jp": "昼ご飯を食べます。",
+      "reading": "ひるごはんをたべます。",
+      "zh": "吃午餐。"
+    }
+  },
+  {
+    "id": "n5-v258",
+    "level": "N5",
+    "word": "晩ご飯",
+    "reading": "ばんごはん",
+    "pos": "名詞",
+    "meaning_zh": "晚餐",
+    "example": {
+      "jp": "晩ご飯を作ります。",
+      "reading": "ばんごはんをつくります。",
+      "zh": "做晚餐。"
+    }
+  },
+  {
+    "id": "n5-v259",
+    "level": "N5",
+    "word": "レストラン",
+    "reading": "レストラン",
+    "pos": "名詞",
+    "meaning_zh": "餐廳",
+    "example": {
+      "jp": "レストランで食べます。",
+      "reading": "れすとらんでたべます。",
+      "zh": "在餐廳吃飯。"
+    }
+  },
+  {
+    "id": "n5-v260",
+    "level": "N5",
+    "word": "お酒",
+    "reading": "おさけ",
+    "pos": "名詞",
+    "meaning_zh": "酒",
+    "example": {
+      "jp": "お酒を飲みます。",
+      "reading": "おさけをのみます。",
+      "zh": "喝酒。"
+    }
+  },
+  {
+    "id": "n5-v261",
+    "level": "N5",
+    "word": "スープ",
+    "reading": "スープ",
+    "pos": "名詞",
+    "meaning_zh": "湯",
+    "example": {
+      "jp": "スープを飲みます。",
+      "reading": "すーぷをのみます。",
+      "zh": "喝湯。"
+    }
+  },
+  {
+    "id": "n5-v262",
+    "level": "N5",
+    "word": "学校",
+    "reading": "がっこう",
+    "pos": "名詞",
+    "meaning_zh": "學校",
+    "example": {
+      "jp": "学校へ行きます。",
+      "reading": "がっこうへいきます。",
+      "zh": "去學校。"
+    }
+  },
+  {
+    "id": "n5-v263",
+    "level": "N5",
+    "word": "大学",
+    "reading": "だいがく",
+    "pos": "名詞",
+    "meaning_zh": "大學",
+    "example": {
+      "jp": "大学で勉強します。",
+      "reading": "だいがくでべんきょうします。",
+      "zh": "在大學讀書。"
+    }
+  },
+  {
+    "id": "n5-v264",
+    "level": "N5",
+    "word": "会社",
+    "reading": "かいしゃ",
+    "pos": "名詞",
+    "meaning_zh": "公司",
+    "example": {
+      "jp": "会社で働きます。",
+      "reading": "かいしゃではたらきます。",
+      "zh": "在公司工作。"
+    }
+  },
+  {
+    "id": "n5-v265",
+    "level": "N5",
+    "word": "病院",
+    "reading": "びょういん",
+    "pos": "名詞",
+    "meaning_zh": "醫院",
+    "example": {
+      "jp": "病院へ行きます。",
+      "reading": "びょういんへいきます。",
+      "zh": "去醫院。"
+    }
+  },
+  {
+    "id": "n5-v266",
+    "level": "N5",
+    "word": "銀行",
+    "reading": "ぎんこう",
+    "pos": "名詞",
+    "meaning_zh": "銀行",
+    "example": {
+      "jp": "銀行でお金を出します。",
+      "reading": "ぎんこうでおかねをだします。",
+      "zh": "在銀行領錢。"
+    }
+  },
+  {
+    "id": "n5-v267",
+    "level": "N5",
+    "word": "郵便局",
+    "reading": "ゆうびんきょく",
+    "pos": "名詞",
+    "meaning_zh": "郵局",
+    "example": {
+      "jp": "郵便局で手紙を出します。",
+      "reading": "ゆうびんきょくでてがみをだします。",
+      "zh": "在郵局寄信。"
+    }
+  },
+  {
+    "id": "n5-v268",
+    "level": "N5",
+    "word": "駅",
+    "reading": "えき",
+    "pos": "名詞",
+    "meaning_zh": "車站",
+    "example": {
+      "jp": "駅で待ちます。",
+      "reading": "えきでまちます。",
+      "zh": "在車站等。"
+    }
+  },
+  {
+    "id": "n5-v269",
+    "level": "N5",
+    "word": "店",
+    "reading": "みせ",
+    "pos": "名詞",
+    "meaning_zh": "商店",
+    "example": {
+      "jp": "店で買います。",
+      "reading": "みせでかいます。",
+      "zh": "在店裡買。"
+    }
+  },
+  {
+    "id": "n5-v270",
+    "level": "N5",
+    "word": "デパート",
+    "reading": "デパート",
+    "pos": "名詞",
+    "meaning_zh": "百貨公司",
+    "example": {
+      "jp": "デパートで服を買います。",
+      "reading": "でぱーとでふくをかいます。",
+      "zh": "在百貨公司買衣服。"
+    }
+  },
+  {
+    "id": "n5-v271",
+    "level": "N5",
+    "word": "スーパー",
+    "reading": "スーパー",
+    "pos": "名詞",
+    "meaning_zh": "超市",
+    "example": {
+      "jp": "スーパーで買い物します。",
+      "reading": "すーぱーでかいものします。",
+      "zh": "在超市購物。"
+    }
+  },
+  {
+    "id": "n5-v272",
+    "level": "N5",
+    "word": "公園",
+    "reading": "こうえん",
+    "pos": "名詞",
+    "meaning_zh": "公園",
+    "example": {
+      "jp": "公園で遊びます。",
+      "reading": "こうえんであそびます。",
+      "zh": "在公園玩。"
+    }
+  },
+  {
+    "id": "n5-v273",
+    "level": "N5",
+    "word": "図書館",
+    "reading": "としょかん",
+    "pos": "名詞",
+    "meaning_zh": "圖書館",
+    "example": {
+      "jp": "図書館で本を読みます。",
+      "reading": "としょかんでほんをよみます。",
+      "zh": "在圖書館看書。"
+    }
+  },
+  {
+    "id": "n5-v274",
+    "level": "N5",
+    "word": "映画館",
+    "reading": "えいがかん",
+    "pos": "名詞",
+    "meaning_zh": "電影院",
+    "example": {
+      "jp": "映画館で映画を見ます。",
+      "reading": "えいがかんでえいがをみます。",
+      "zh": "在電影院看電影。"
+    }
+  },
+  {
+    "id": "n5-v275",
+    "level": "N5",
+    "word": "喫茶店",
+    "reading": "きっさてん",
+    "pos": "名詞",
+    "meaning_zh": "咖啡廳",
+    "example": {
+      "jp": "喫茶店でコーヒーを飲みます。",
+      "reading": "きっさてんでこーひーをのみます。",
+      "zh": "在咖啡廳喝咖啡。"
+    }
+  },
+  {
+    "id": "n5-v276",
+    "level": "N5",
+    "word": "家",
+    "reading": "いえ",
+    "pos": "名詞",
+    "meaning_zh": "家",
+    "example": {
+      "jp": "家に帰ります。",
+      "reading": "いえにかえります。",
+      "zh": "回家。"
+    }
+  },
+  {
+    "id": "n5-v277",
+    "level": "N5",
+    "word": "部屋",
+    "reading": "へや",
+    "pos": "名詞",
+    "meaning_zh": "房間",
+    "example": {
+      "jp": "部屋を掃除します。",
+      "reading": "へやをそうじします。",
+      "zh": "打掃房間。"
+    }
+  },
+  {
+    "id": "n5-v278",
+    "level": "N5",
+    "word": "トイレ",
+    "reading": "トイレ",
+    "pos": "名詞",
+    "meaning_zh": "廁所",
+    "example": {
+      "jp": "トイレはどこですか。",
+      "reading": "といれはどこですか。",
+      "zh": "廁所在哪裡?"
+    }
+  },
+  {
+    "id": "n5-v279",
+    "level": "N5",
+    "word": "教室",
+    "reading": "きょうしつ",
+    "pos": "名詞",
+    "meaning_zh": "教室",
+    "example": {
+      "jp": "教室で勉強します。",
+      "reading": "きょうしつでべんきょうします。",
+      "zh": "在教室學習。"
+    }
+  },
+  {
+    "id": "n5-v280",
+    "level": "N5",
+    "word": "空港",
+    "reading": "くうこう",
+    "pos": "名詞",
+    "meaning_zh": "機場",
+    "example": {
+      "jp": "空港へ行きます。",
+      "reading": "くうこうへいきます。",
+      "zh": "去機場。"
+    }
+  },
+  {
+    "id": "n5-v281",
+    "level": "N5",
+    "word": "ホテル",
+    "reading": "ホテル",
+    "pos": "名詞",
+    "meaning_zh": "飯店",
+    "example": {
+      "jp": "ホテルに泊まります。",
+      "reading": "ほてるにとまります。",
+      "zh": "住飯店。"
+    }
+  },
+  {
+    "id": "n5-v282",
+    "level": "N5",
+    "word": "町",
+    "reading": "まち",
+    "pos": "名詞",
+    "meaning_zh": "城鎮;街道",
+    "example": {
+      "jp": "にぎやかな町です。",
+      "reading": "にぎやかなまちです。",
+      "zh": "熱鬧的城鎮。"
+    }
+  },
+  {
+    "id": "n5-v283",
+    "level": "N5",
+    "word": "国",
+    "reading": "くに",
+    "pos": "名詞",
+    "meaning_zh": "國家",
+    "example": {
+      "jp": "国へ帰ります。",
+      "reading": "くにへかえります。",
+      "zh": "回國。"
+    }
+  },
+  {
+    "id": "n5-v284",
+    "level": "N5",
+    "word": "頭",
+    "reading": "あたま",
+    "pos": "名詞",
+    "meaning_zh": "頭",
+    "example": {
+      "jp": "頭が痛いです。",
+      "reading": "あたまがいたいです。",
+      "zh": "頭痛。"
+    }
+  },
+  {
+    "id": "n5-v285",
+    "level": "N5",
+    "word": "顔",
+    "reading": "かお",
+    "pos": "名詞",
+    "meaning_zh": "臉",
+    "example": {
+      "jp": "顔を洗います。",
+      "reading": "かおをあらいます。",
+      "zh": "洗臉。"
+    }
+  },
+  {
+    "id": "n5-v286",
+    "level": "N5",
+    "word": "目",
+    "reading": "め",
+    "pos": "名詞",
+    "meaning_zh": "眼睛",
+    "example": {
+      "jp": "目が大きいです。",
+      "reading": "めがおおきいです。",
+      "zh": "眼睛很大。"
+    }
+  },
+  {
+    "id": "n5-v287",
+    "level": "N5",
+    "word": "耳",
+    "reading": "みみ",
+    "pos": "名詞",
+    "meaning_zh": "耳朵",
+    "example": {
+      "jp": "耳が痛いです。",
+      "reading": "みみがいたいです。",
+      "zh": "耳朵痛。"
+    }
+  },
+  {
+    "id": "n5-v288",
+    "level": "N5",
+    "word": "口",
+    "reading": "くち",
+    "pos": "名詞",
+    "meaning_zh": "嘴巴",
+    "example": {
+      "jp": "口を開けます。",
+      "reading": "くちをあけます。",
+      "zh": "張開嘴巴。"
+    }
+  },
+  {
+    "id": "n5-v289",
+    "level": "N5",
+    "word": "手",
+    "reading": "て",
+    "pos": "名詞",
+    "meaning_zh": "手",
+    "example": {
+      "jp": "手を洗います。",
+      "reading": "てをあらいます。",
+      "zh": "洗手。"
+    }
+  },
+  {
+    "id": "n5-v290",
+    "level": "N5",
+    "word": "足",
+    "reading": "あし",
+    "pos": "名詞",
+    "meaning_zh": "腳",
+    "example": {
+      "jp": "足が痛いです。",
+      "reading": "あしがいたいです。",
+      "zh": "腳痛。"
+    }
+  },
+  {
+    "id": "n5-v291",
+    "level": "N5",
+    "word": "体",
+    "reading": "からだ",
+    "pos": "名詞",
+    "meaning_zh": "身體",
+    "example": {
+      "jp": "体が弱いです。",
+      "reading": "からだがよわいです。",
+      "zh": "身體虛弱。"
+    }
+  },
+  {
+    "id": "n5-v292",
+    "level": "N5",
+    "word": "髪",
+    "reading": "かみ",
+    "pos": "名詞",
+    "meaning_zh": "頭髮",
+    "example": {
+      "jp": "髪が長いです。",
+      "reading": "かみがながいです。",
+      "zh": "頭髮長。"
+    }
+  },
+  {
+    "id": "n5-v293",
+    "level": "N5",
+    "word": "お腹",
+    "reading": "おなか",
+    "pos": "名詞",
+    "meaning_zh": "肚子",
+    "example": {
+      "jp": "お腹が痛いです。",
+      "reading": "おなかがいたいです。",
+      "zh": "肚子痛。"
+    }
+  },
+  {
+    "id": "n5-v294",
+    "level": "N5",
+    "word": "学生",
+    "reading": "がくせい",
+    "pos": "名詞",
+    "meaning_zh": "學生",
+    "example": {
+      "jp": "学生は勉強します。",
+      "reading": "がくせいはべんきょうします。",
+      "zh": "學生要學習。"
+    }
+  },
+  {
+    "id": "n5-v295",
+    "level": "N5",
+    "word": "先生",
+    "reading": "せんせい",
+    "pos": "名詞",
+    "meaning_zh": "老師",
+    "example": {
+      "jp": "先生に質問します。",
+      "reading": "せんせいにしつもんします。",
+      "zh": "向老師提問。"
+    }
+  },
+  {
+    "id": "n5-v296",
+    "level": "N5",
+    "word": "生徒",
+    "reading": "せいと",
+    "pos": "名詞",
+    "meaning_zh": "(中小學)學生",
+    "example": {
+      "jp": "生徒は元気です。",
+      "reading": "せいとはげんきです。",
+      "zh": "學生很有精神。"
+    }
+  },
+  {
+    "id": "n5-v297",
+    "level": "N5",
+    "word": "会社員",
+    "reading": "かいしゃいん",
+    "pos": "名詞",
+    "meaning_zh": "上班族",
+    "example": {
+      "jp": "父は会社員です。",
+      "reading": "ちちはかいしゃいんです。",
+      "zh": "家父是上班族。"
+    }
+  },
+  {
+    "id": "n5-v298",
+    "level": "N5",
+    "word": "医者",
+    "reading": "いしゃ",
+    "pos": "名詞",
+    "meaning_zh": "醫生",
+    "example": {
+      "jp": "医者になりたいです。",
+      "reading": "いしゃになりたいです。",
+      "zh": "想成為醫生。"
+    }
+  },
+  {
+    "id": "n5-v299",
+    "level": "N5",
+    "word": "看護師",
+    "reading": "かんごし",
+    "pos": "名詞",
+    "meaning_zh": "護士",
+    "example": {
+      "jp": "姉は看護師です。",
+      "reading": "あねはかんごしです。",
+      "zh": "家姊是護士。"
+    }
+  },
+  {
+    "id": "n5-v300",
+    "level": "N5",
+    "word": "友達",
+    "reading": "ともだち",
+    "pos": "名詞",
+    "meaning_zh": "朋友",
+    "example": {
+      "jp": "友達と遊びます。",
+      "reading": "ともだちとあそびます。",
+      "zh": "跟朋友玩。"
+    }
+  },
+  {
+    "id": "n5-v301",
+    "level": "N5",
+    "word": "授業",
+    "reading": "じゅぎょう",
+    "pos": "名詞",
+    "meaning_zh": "上課;課程",
+    "example": {
+      "jp": "授業があります。",
+      "reading": "じゅぎょうがあります。",
+      "zh": "有課。"
+    }
+  },
+  {
+    "id": "n5-v302",
+    "level": "N5",
+    "word": "試験",
+    "reading": "しけん",
+    "pos": "名詞",
+    "meaning_zh": "考試",
+    "example": {
+      "jp": "試験を受けます。",
+      "reading": "しけんをうけます。",
+      "zh": "參加考試。"
+    }
+  },
+  {
+    "id": "n5-v303",
+    "level": "N5",
+    "word": "宿題",
+    "reading": "しゅくだい",
+    "pos": "名詞",
+    "meaning_zh": "作業",
+    "example": {
+      "jp": "宿題をします。",
+      "reading": "しゅくだいをします。",
+      "zh": "寫作業。"
+    }
+  },
+  {
+    "id": "n5-v304",
+    "level": "N5",
+    "word": "辞書",
+    "reading": "じしょ",
+    "pos": "名詞",
+    "meaning_zh": "字典",
+    "example": {
+      "jp": "辞書を使います。",
+      "reading": "じしょをつかいます。",
+      "zh": "使用字典。"
+    }
+  },
+  {
+    "id": "n5-v305",
+    "level": "N5",
+    "word": "本",
+    "reading": "ほん",
+    "pos": "名詞",
+    "meaning_zh": "書",
+    "example": {
+      "jp": "本を読みます。",
+      "reading": "ほんをよみます。",
+      "zh": "看書。"
+    }
+  },
+  {
+    "id": "n5-v306",
+    "level": "N5",
+    "word": "ノート",
+    "reading": "ノート",
+    "pos": "名詞",
+    "meaning_zh": "筆記本",
+    "example": {
+      "jp": "ノートに書きます。",
+      "reading": "のーとにかきます。",
+      "zh": "寫在筆記本上。"
+    }
+  },
+  {
+    "id": "n5-v307",
+    "level": "N5",
+    "word": "ペン",
+    "reading": "ペン",
+    "pos": "名詞",
+    "meaning_zh": "筆",
+    "example": {
+      "jp": "ペンで書きます。",
+      "reading": "ぺんでかきます。",
+      "zh": "用筆寫。"
+    }
+  },
+  {
+    "id": "n5-v308",
+    "level": "N5",
+    "word": "鉛筆",
+    "reading": "えんぴつ",
+    "pos": "名詞",
+    "meaning_zh": "鉛筆",
+    "example": {
+      "jp": "鉛筆で書きます。",
+      "reading": "えんぴつでかきます。",
+      "zh": "用鉛筆寫。"
+    }
+  },
+  {
+    "id": "n5-v309",
+    "level": "N5",
+    "word": "紙",
+    "reading": "かみ",
+    "pos": "名詞",
+    "meaning_zh": "紙",
+    "example": {
+      "jp": "紙に書きます。",
+      "reading": "かみにかきます。",
+      "zh": "寫在紙上。"
+    }
+  },
+  {
+    "id": "n5-v310",
+    "level": "N5",
+    "word": "漢字",
+    "reading": "かんじ",
+    "pos": "名詞",
+    "meaning_zh": "漢字",
+    "example": {
+      "jp": "漢字を習います。",
+      "reading": "かんじをならいます。",
+      "zh": "學漢字。"
+    }
+  },
+  {
+    "id": "n5-v311",
+    "level": "N5",
+    "word": "言葉",
+    "reading": "ことば",
+    "pos": "名詞",
+    "meaning_zh": "語言;詞語",
+    "example": {
+      "jp": "日本語の言葉を覚えます。",
+      "reading": "にほんごのことばをおぼえます。",
+      "zh": "記日語單詞。"
+    }
+  },
+  {
+    "id": "n5-v312",
+    "level": "N5",
+    "word": "英語",
+    "reading": "えいご",
+    "pos": "名詞",
+    "meaning_zh": "英語",
+    "example": {
+      "jp": "英語を勉強します。",
+      "reading": "えいごをべんきょうします。",
+      "zh": "學英語。"
+    }
+  },
+  {
+    "id": "n5-v313",
+    "level": "N5",
+    "word": "日本語",
+    "reading": "にほんご",
+    "pos": "名詞",
+    "meaning_zh": "日語",
+    "example": {
+      "jp": "日本語が上手です。",
+      "reading": "にほんごがじょうずです。",
+      "zh": "日語很好。"
+    }
+  },
+  {
+    "id": "n5-v314",
+    "level": "N5",
+    "word": "仕事",
+    "reading": "しごと",
+    "pos": "名詞",
+    "meaning_zh": "工作",
+    "example": {
+      "jp": "仕事が忙しいです。",
+      "reading": "しごとがいそがしいです。",
+      "zh": "工作很忙。"
+    }
+  },
+  {
+    "id": "n5-v315",
+    "level": "N5",
+    "word": "天気",
+    "reading": "てんき",
+    "pos": "名詞",
+    "meaning_zh": "天氣",
+    "example": {
+      "jp": "天気がいいです。",
+      "reading": "てんきがいいです。",
+      "zh": "天氣很好。"
+    }
+  },
+  {
+    "id": "n5-v316",
+    "level": "N5",
+    "word": "雨",
+    "reading": "あめ",
+    "pos": "名詞",
+    "meaning_zh": "雨",
+    "example": {
+      "jp": "雨が降ります。",
+      "reading": "あめがふります。",
+      "zh": "下雨。"
+    }
+  },
+  {
+    "id": "n5-v317",
+    "level": "N5",
+    "word": "雪",
+    "reading": "ゆき",
+    "pos": "名詞",
+    "meaning_zh": "雪",
+    "example": {
+      "jp": "雪が降ります。",
+      "reading": "ゆきがふります。",
+      "zh": "下雪。"
+    }
+  },
+  {
+    "id": "n5-v318",
+    "level": "N5",
+    "word": "風",
+    "reading": "かぜ",
+    "pos": "名詞",
+    "meaning_zh": "風",
+    "example": {
+      "jp": "風が強いです。",
+      "reading": "かぜがつよいです。",
+      "zh": "風很強。"
+    }
+  },
+  {
+    "id": "n5-v319",
+    "level": "N5",
+    "word": "空",
+    "reading": "そら",
+    "pos": "名詞",
+    "meaning_zh": "天空",
+    "example": {
+      "jp": "空が青いです。",
+      "reading": "そらがあおいです。",
+      "zh": "天空是藍色的。"
+    }
+  },
+  {
+    "id": "n5-v320",
+    "level": "N5",
+    "word": "山",
+    "reading": "やま",
+    "pos": "名詞",
+    "meaning_zh": "山",
+    "example": {
+      "jp": "山に登ります。",
+      "reading": "やまにのぼります。",
+      "zh": "爬山。"
+    }
+  },
+  {
+    "id": "n5-v321",
+    "level": "N5",
+    "word": "川",
+    "reading": "かわ",
+    "pos": "名詞",
+    "meaning_zh": "河",
+    "example": {
+      "jp": "川で泳ぎます。",
+      "reading": "かわでおよぎます。",
+      "zh": "在河裡游泳。"
+    }
+  },
+  {
+    "id": "n5-v322",
+    "level": "N5",
+    "word": "海",
+    "reading": "うみ",
+    "pos": "名詞",
+    "meaning_zh": "海",
+    "example": {
+      "jp": "海で泳ぎます。",
+      "reading": "うみでおよぎます。",
+      "zh": "在海裡游泳。"
+    }
+  },
+  {
+    "id": "n5-v323",
+    "level": "N5",
+    "word": "木",
+    "reading": "き",
+    "pos": "名詞",
+    "meaning_zh": "樹",
+    "example": {
+      "jp": "木が大きいです。",
+      "reading": "きがおおきいです。",
+      "zh": "樹很大。"
+    }
+  },
+  {
+    "id": "n5-v324",
+    "level": "N5",
+    "word": "花",
+    "reading": "はな",
+    "pos": "名詞",
+    "meaning_zh": "花",
+    "example": {
+      "jp": "花がきれいです。",
+      "reading": "はながきれいです。",
+      "zh": "花很漂亮。"
+    }
+  },
+  {
+    "id": "n5-v325",
+    "level": "N5",
+    "word": "春",
+    "reading": "はる",
+    "pos": "名詞",
+    "meaning_zh": "春天",
+    "example": {
+      "jp": "春は暖かいです。",
+      "reading": "はるはあたたかいです。",
+      "zh": "春天很溫暖。"
+    }
+  },
+  {
+    "id": "n5-v326",
+    "level": "N5",
+    "word": "夏",
+    "reading": "なつ",
+    "pos": "名詞",
+    "meaning_zh": "夏天",
+    "example": {
+      "jp": "夏は暑いです。",
+      "reading": "なつはあついです。",
+      "zh": "夏天很熱。"
+    }
+  },
+  {
+    "id": "n5-v327",
+    "level": "N5",
+    "word": "秋",
+    "reading": "あき",
+    "pos": "名詞",
+    "meaning_zh": "秋天",
+    "example": {
+      "jp": "秋は涼しいです。",
+      "reading": "あきはすずしいです。",
+      "zh": "秋天很涼爽。"
+    }
+  },
+  {
+    "id": "n5-v328",
+    "level": "N5",
+    "word": "冬",
+    "reading": "ふゆ",
+    "pos": "名詞",
+    "meaning_zh": "冬天",
+    "example": {
+      "jp": "冬は寒いです。",
+      "reading": "ふゆはさむいです。",
+      "zh": "冬天很冷。"
+    }
+  },
+  {
+    "id": "n5-v329",
+    "level": "N5",
+    "word": "犬",
+    "reading": "いぬ",
+    "pos": "名詞",
+    "meaning_zh": "狗",
+    "example": {
+      "jp": "犬が好きです。",
+      "reading": "いぬがすきです。",
+      "zh": "喜歡狗。"
+    }
+  },
+  {
+    "id": "n5-v330",
+    "level": "N5",
+    "word": "猫",
+    "reading": "ねこ",
+    "pos": "名詞",
+    "meaning_zh": "貓",
+    "example": {
+      "jp": "猫がかわいいです。",
+      "reading": "ねこがかわいいです。",
+      "zh": "貓很可愛。"
+    }
+  },
+  {
+    "id": "n5-v331",
+    "level": "N5",
+    "word": "鳥",
+    "reading": "とり",
+    "pos": "名詞",
+    "meaning_zh": "鳥",
+    "example": {
+      "jp": "鳥が鳴きます。",
+      "reading": "とりがなきます。",
+      "zh": "鳥在叫。"
+    }
+  },
+  {
+    "id": "n5-v332",
+    "level": "N5",
+    "word": "時計",
+    "reading": "とけい",
+    "pos": "名詞",
+    "meaning_zh": "時鐘;手錶",
+    "example": {
+      "jp": "時計を見ます。",
+      "reading": "とけいをみます。",
+      "zh": "看時鐘。"
+    }
+  },
+  {
+    "id": "n5-v333",
+    "level": "N5",
+    "word": "かばん",
+    "reading": "かばん",
+    "pos": "名詞",
+    "meaning_zh": "包包",
+    "example": {
+      "jp": "かばんを持ちます。",
+      "reading": "かばんをもちます。",
+      "zh": "拿包包。"
+    }
+  },
+  {
+    "id": "n5-v334",
+    "level": "N5",
+    "word": "傘",
+    "reading": "かさ",
+    "pos": "名詞",
+    "meaning_zh": "傘",
+    "example": {
+      "jp": "傘を持って行きます。",
+      "reading": "かさをもっていきます。",
+      "zh": "帶傘去。"
+    }
+  },
+  {
+    "id": "n5-v335",
+    "level": "N5",
+    "word": "財布",
+    "reading": "さいふ",
+    "pos": "名詞",
+    "meaning_zh": "錢包",
+    "example": {
+      "jp": "財布を忘れました。",
+      "reading": "さいふをわすれました。",
+      "zh": "忘記帶錢包了。"
+    }
+  },
+  {
+    "id": "n5-v336",
+    "level": "N5",
+    "word": "眼鏡",
+    "reading": "めがね",
+    "pos": "名詞",
+    "meaning_zh": "眼鏡",
+    "example": {
+      "jp": "眼鏡をかけます。",
+      "reading": "めがねをかけます。",
+      "zh": "戴眼鏡。"
+    }
+  },
+  {
+    "id": "n5-v337",
+    "level": "N5",
+    "word": "靴",
+    "reading": "くつ",
+    "pos": "名詞",
+    "meaning_zh": "鞋子",
+    "example": {
+      "jp": "靴を履きます。",
+      "reading": "くつをはきます。",
+      "zh": "穿鞋子。"
+    }
+  },
+  {
+    "id": "n5-v338",
+    "level": "N5",
+    "word": "服",
+    "reading": "ふく",
+    "pos": "名詞",
+    "meaning_zh": "衣服",
+    "example": {
+      "jp": "服を買います。",
+      "reading": "ふくをかいます。",
+      "zh": "買衣服。"
+    }
+  },
+  {
+    "id": "n5-v339",
+    "level": "N5",
+    "word": "シャツ",
+    "reading": "シャツ",
+    "pos": "名詞",
+    "meaning_zh": "襯衫",
+    "example": {
+      "jp": "シャツを着ます。",
+      "reading": "しゃつをきます。",
+      "zh": "穿襯衫。"
+    }
+  },
+  {
+    "id": "n5-v340",
+    "level": "N5",
+    "word": "帽子",
+    "reading": "ぼうし",
+    "pos": "名詞",
+    "meaning_zh": "帽子",
+    "example": {
+      "jp": "帽子をかぶります。",
+      "reading": "ぼうしをかぶります。",
+      "zh": "戴帽子。"
+    }
+  },
+  {
+    "id": "n5-v341",
+    "level": "N5",
+    "word": "テレビ",
+    "reading": "テレビ",
+    "pos": "名詞",
+    "meaning_zh": "電視",
+    "example": {
+      "jp": "テレビを見ます。",
+      "reading": "てれびをみます。",
+      "zh": "看電視。"
+    }
+  },
+  {
+    "id": "n5-v342",
+    "level": "N5",
+    "word": "ラジオ",
+    "reading": "ラジオ",
+    "pos": "名詞",
+    "meaning_zh": "收音機",
+    "example": {
+      "jp": "ラジオを聞きます。",
+      "reading": "らじおをききます。",
+      "zh": "聽收音機。"
+    }
+  },
+  {
+    "id": "n5-v343",
+    "level": "N5",
+    "word": "電話",
+    "reading": "でんわ",
+    "pos": "名詞",
+    "meaning_zh": "電話",
+    "example": {
+      "jp": "電話をかけます。",
+      "reading": "でんわをかけます。",
+      "zh": "打電話。"
+    }
+  },
+  {
+    "id": "n5-v344",
+    "level": "N5",
+    "word": "パソコン",
+    "reading": "パソコン",
+    "pos": "名詞",
+    "meaning_zh": "電腦",
+    "example": {
+      "jp": "パソコンを使います。",
+      "reading": "ぱそこんをつかいます。",
+      "zh": "使用電腦。"
+    }
+  },
+  {
+    "id": "n5-v345",
+    "level": "N5",
+    "word": "カメラ",
+    "reading": "カメラ",
+    "pos": "名詞",
+    "meaning_zh": "相機",
+    "example": {
+      "jp": "カメラで撮ります。",
+      "reading": "かめらでとります。",
+      "zh": "用相機拍照。"
+    }
+  },
+  {
+    "id": "n5-v346",
+    "level": "N5",
+    "word": "鍵",
+    "reading": "かぎ",
+    "pos": "名詞",
+    "meaning_zh": "鑰匙",
+    "example": {
+      "jp": "鍵を忘れました。",
+      "reading": "かぎをわすれました。",
+      "zh": "忘記帶鑰匙了。"
+    }
+  },
+  {
+    "id": "n5-v347",
+    "level": "N5",
+    "word": "机",
+    "reading": "つくえ",
+    "pos": "名詞",
+    "meaning_zh": "桌子",
+    "example": {
+      "jp": "机の上に本があります。",
+      "reading": "つくえのうえにほんがあります。",
+      "zh": "桌上有書。"
+    }
+  },
+  {
+    "id": "n5-v348",
+    "level": "N5",
+    "word": "椅子",
+    "reading": "いす",
+    "pos": "名詞",
+    "meaning_zh": "椅子",
+    "example": {
+      "jp": "椅子に座ります。",
+      "reading": "いすにすわります。",
+      "zh": "坐在椅子上。"
+    }
+  },
+  {
+    "id": "n5-v349",
+    "level": "N5",
+    "word": "ドア",
+    "reading": "ドア",
+    "pos": "名詞",
+    "meaning_zh": "門",
+    "example": {
+      "jp": "ドアを開けます。",
+      "reading": "どあをあけます。",
+      "zh": "開門。"
+    }
+  },
+  {
+    "id": "n5-v350",
+    "level": "N5",
+    "word": "窓",
+    "reading": "まど",
+    "pos": "名詞",
+    "meaning_zh": "窗戶",
+    "example": {
+      "jp": "窓を開けます。",
+      "reading": "まどをあけます。",
+      "zh": "開窗。"
+    }
+  },
+  {
+    "id": "n5-v351",
+    "level": "N5",
+    "word": "電気",
+    "reading": "でんき",
+    "pos": "名詞",
+    "meaning_zh": "電;電燈",
+    "example": {
+      "jp": "電気を消します。",
+      "reading": "でんきをけします。",
+      "zh": "關燈。"
+    }
+  },
+  {
+    "id": "n5-v352",
+    "level": "N5",
+    "word": "お金",
+    "reading": "おかね",
+    "pos": "名詞",
+    "meaning_zh": "錢",
+    "example": {
+      "jp": "お金がありません。",
+      "reading": "おかねがありません。",
+      "zh": "沒有錢。"
+    }
+  },
+  {
+    "id": "n5-v353",
+    "level": "N5",
+    "word": "手紙",
+    "reading": "てがみ",
+    "pos": "名詞",
+    "meaning_zh": "信",
+    "example": {
+      "jp": "手紙を書きます。",
+      "reading": "てがみをかきます。",
+      "zh": "寫信。"
+    }
+  },
+  {
+    "id": "n5-v354",
+    "level": "N5",
+    "word": "切符",
+    "reading": "きっぷ",
+    "pos": "名詞",
+    "meaning_zh": "車票",
+    "example": {
+      "jp": "切符を買います。",
+      "reading": "きっぷをかいます。",
+      "zh": "買車票。"
+    }
+  },
+  {
+    "id": "n5-v355",
+    "level": "N5",
+    "word": "荷物",
+    "reading": "にもつ",
+    "pos": "名詞",
+    "meaning_zh": "行李",
+    "example": {
+      "jp": "荷物が重いです。",
+      "reading": "にもつがおもいです。",
+      "zh": "行李很重。"
+    }
+  },
+  {
+    "id": "n5-v356",
+    "level": "N5",
+    "word": "箱",
+    "reading": "はこ",
+    "pos": "名詞",
+    "meaning_zh": "箱子",
+    "example": {
+      "jp": "箱に入れます。",
+      "reading": "はこにいれます。",
+      "zh": "放進箱子。"
+    }
+  },
+  {
+    "id": "n5-v357",
+    "level": "N5",
+    "word": "写真",
+    "reading": "しゃしん",
+    "pos": "名詞",
+    "meaning_zh": "照片",
+    "example": {
+      "jp": "写真を撮ります。",
+      "reading": "しゃしんをとります。",
+      "zh": "拍照。"
+    }
+  },
+  {
+    "id": "n5-v358",
+    "level": "N5",
+    "word": "新聞",
+    "reading": "しんぶん",
+    "pos": "名詞",
+    "meaning_zh": "報紙",
+    "example": {
+      "jp": "新聞を読みます。",
+      "reading": "しんぶんをよみます。",
+      "zh": "看報紙。"
+    }
+  },
+  {
+    "id": "n5-v359",
+    "level": "N5",
+    "word": "地図",
+    "reading": "ちず",
+    "pos": "名詞",
+    "meaning_zh": "地圖",
+    "example": {
+      "jp": "地図を見ます。",
+      "reading": "ちずをみます。",
+      "zh": "看地圖。"
+    }
+  },
+  {
+    "id": "n5-v360",
+    "level": "N5",
+    "word": "車",
+    "reading": "くるま",
+    "pos": "名詞",
+    "meaning_zh": "車子",
+    "example": {
+      "jp": "車で行きます。",
+      "reading": "くるまでいきます。",
+      "zh": "開車去。"
+    }
+  },
+  {
+    "id": "n5-v361",
+    "level": "N5",
+    "word": "電車",
+    "reading": "でんしゃ",
+    "pos": "名詞",
+    "meaning_zh": "電車",
+    "example": {
+      "jp": "電車に乗ります。",
+      "reading": "でんしゃにのります。",
+      "zh": "搭電車。"
+    }
+  },
+  {
+    "id": "n5-v362",
+    "level": "N5",
+    "word": "バス",
+    "reading": "バス",
+    "pos": "名詞",
+    "meaning_zh": "公車",
+    "example": {
+      "jp": "バスに乗ります。",
+      "reading": "ばすにのります。",
+      "zh": "搭公車。"
+    }
+  },
+  {
+    "id": "n5-v363",
+    "level": "N5",
+    "word": "タクシー",
+    "reading": "タクシー",
+    "pos": "名詞",
+    "meaning_zh": "計程車",
+    "example": {
+      "jp": "タクシーに乗ります。",
+      "reading": "たくしーにのります。",
+      "zh": "搭計程車。"
+    }
+  },
+  {
+    "id": "n5-v364",
+    "level": "N5",
+    "word": "自転車",
+    "reading": "じてんしゃ",
+    "pos": "名詞",
+    "meaning_zh": "腳踏車",
+    "example": {
+      "jp": "自転車に乗ります。",
+      "reading": "じてんしゃにのります。",
+      "zh": "騎腳踏車。"
+    }
+  },
+  {
+    "id": "n5-v365",
+    "level": "N5",
+    "word": "飛行機",
+    "reading": "ひこうき",
+    "pos": "名詞",
+    "meaning_zh": "飛機",
+    "example": {
+      "jp": "飛行機で行きます。",
+      "reading": "ひこうきでいきます。",
+      "zh": "搭飛機去。"
+    }
+  },
+  {
+    "id": "n5-v366",
+    "level": "N5",
+    "word": "道",
+    "reading": "みち",
+    "pos": "名詞",
+    "meaning_zh": "道路",
+    "example": {
+      "jp": "道を渡ります。",
+      "reading": "みちをわたります。",
+      "zh": "過馬路。"
+    }
+  },
+  {
+    "id": "n5-v367",
+    "level": "N5",
+    "word": "一つ",
+    "reading": "ひとつ",
+    "pos": "名詞",
+    "meaning_zh": "一個",
+    "example": {
+      "jp": "りんごを一つ食べます。",
+      "reading": "りんごをひとつたべます。",
+      "zh": "吃一個蘋果。"
+    }
+  },
+  {
+    "id": "n5-v368",
+    "level": "N5",
+    "word": "二つ",
+    "reading": "ふたつ",
+    "pos": "名詞",
+    "meaning_zh": "兩個",
+    "example": {
+      "jp": "卵を二つ買います。",
+      "reading": "たまごをふたつかいます。",
+      "zh": "買兩個蛋。"
+    }
+  },
+  {
+    "id": "n5-v369",
+    "level": "N5",
+    "word": "三つ",
+    "reading": "みっつ",
+    "pos": "名詞",
+    "meaning_zh": "三個",
+    "example": {
+      "jp": "本を三つ持っています。",
+      "reading": "ほんをみっつもっています。",
+      "zh": "有三本書。"
+    }
+  },
+  {
+    "id": "n5-v370",
+    "level": "N5",
+    "word": "一人",
+    "reading": "ひとり",
+    "pos": "名詞",
+    "meaning_zh": "一個人",
+    "example": {
+      "jp": "一人で行きます。",
+      "reading": "ひとりでいきます。",
+      "zh": "一個人去。"
+    }
+  },
+  {
+    "id": "n5-v371",
+    "level": "N5",
+    "word": "二人",
+    "reading": "ふたり",
+    "pos": "名詞",
+    "meaning_zh": "兩個人",
+    "example": {
+      "jp": "二人で映画を見ます。",
+      "reading": "ふたりでえいがをみます。",
+      "zh": "兩個人一起看電影。"
+    }
+  },
+  {
+    "id": "n5-v372",
+    "level": "N5",
+    "word": "何人",
+    "reading": "なんにん",
+    "pos": "名詞",
+    "meaning_zh": "幾個人",
+    "example": {
+      "jp": "何人いますか。",
+      "reading": "なんにんいますか。",
+      "zh": "有幾個人?"
+    }
+  },
+  {
+    "id": "n5-v373",
+    "level": "N5",
+    "word": "何個",
+    "reading": "なんこ",
+    "pos": "名詞",
+    "meaning_zh": "幾個",
+    "example": {
+      "jp": "りんごは何個ありますか。",
+      "reading": "りんごはなんこありますか。",
+      "zh": "有幾個蘋果?"
+    }
+  },
+  {
+    "id": "n5-v374",
+    "level": "N5",
+    "word": "何冊",
+    "reading": "なんさつ",
+    "pos": "名詞",
+    "meaning_zh": "幾本",
+    "example": {
+      "jp": "本は何冊ありますか。",
+      "reading": "ほんはなんさつありますか。",
+      "zh": "有幾本書?"
+    }
+  },
+  {
+    "id": "n5-v375",
+    "level": "N5",
+    "word": "何歳",
+    "reading": "なんさい",
+    "pos": "名詞",
+    "meaning_zh": "幾歲",
+    "example": {
+      "jp": "何歳ですか。",
+      "reading": "なんさいですか。",
+      "zh": "幾歲?"
+    }
+  },
+  {
+    "id": "n5-v376",
+    "level": "N5",
+    "word": "いくつ",
+    "reading": "いくつ",
+    "pos": "名詞",
+    "meaning_zh": "幾個;幾歲",
+    "example": {
+      "jp": "りんごはいくつありますか。",
+      "reading": "りんごはいくつありますか。",
+      "zh": "有幾個蘋果?"
+    }
+  },
+  {
+    "id": "n5-v377",
+    "level": "N5",
+    "word": "いくら",
+    "reading": "いくら",
+    "pos": "名詞",
+    "meaning_zh": "多少錢",
+    "example": {
+      "jp": "これはいくらですか。",
+      "reading": "これはいくらですか。",
+      "zh": "這個多少錢?"
+    }
+  },
+  {
+    "id": "n5-v378",
+    "level": "N5",
+    "word": "とても",
+    "reading": "とても",
+    "pos": "副詞",
+    "meaning_zh": "非常",
+    "example": {
+      "jp": "とても暑いです。",
+      "reading": "とてもあついです。",
+      "zh": "非常熱。"
+    }
+  },
+  {
+    "id": "n5-v379",
+    "level": "N5",
+    "word": "よく",
+    "reading": "よく",
+    "pos": "副詞",
+    "meaning_zh": "經常;好好地",
+    "example": {
+      "jp": "よく勉強します。",
+      "reading": "よくべんきょうします。",
+      "zh": "經常學習。"
+    }
+  },
+  {
+    "id": "n5-v380",
+    "level": "N5",
+    "word": "あまり",
+    "reading": "あまり",
+    "pos": "副詞",
+    "meaning_zh": "不太(接否定)",
+    "example": {
+      "jp": "あまり好きではありません。",
+      "reading": "あまりすきではありません。",
+      "zh": "不太喜歡。"
+    }
+  },
+  {
+    "id": "n5-v381",
+    "level": "N5",
+    "word": "たくさん",
+    "reading": "たくさん",
+    "pos": "副詞",
+    "meaning_zh": "很多",
+    "example": {
+      "jp": "たくさん食べます。",
+      "reading": "たくさんたべます。",
+      "zh": "吃很多。"
+    }
+  },
+  {
+    "id": "n5-v382",
+    "level": "N5",
+    "word": "少し",
+    "reading": "すこし",
+    "pos": "副詞",
+    "meaning_zh": "一點點",
+    "example": {
+      "jp": "少し休みます。",
+      "reading": "すこしやすみます。",
+      "zh": "休息一下。"
+    }
+  },
+  {
+    "id": "n5-v383",
+    "level": "N5",
+    "word": "全然",
+    "reading": "ぜんぜん",
+    "pos": "副詞",
+    "meaning_zh": "完全不(接否定)",
+    "example": {
+      "jp": "全然分かりません。",
+      "reading": "ぜんぜんわかりません。",
+      "zh": "完全不明白。"
+    }
+  },
+  {
+    "id": "n5-v384",
+    "level": "N5",
+    "word": "もう",
+    "reading": "もう",
+    "pos": "副詞",
+    "meaning_zh": "已經",
+    "example": {
+      "jp": "もう食べました。",
+      "reading": "もうたべました。",
+      "zh": "已經吃過了。"
+    }
+  },
+  {
+    "id": "n5-v385",
+    "level": "N5",
+    "word": "まだ",
+    "reading": "まだ",
+    "pos": "副詞",
+    "meaning_zh": "還;尚未",
+    "example": {
+      "jp": "まだ食べていません。",
+      "reading": "まだたべていません。",
+      "zh": "還沒吃。"
+    }
+  },
+  {
+    "id": "n5-v386",
+    "level": "N5",
+    "word": "すぐ",
+    "reading": "すぐ",
+    "pos": "副詞",
+    "meaning_zh": "馬上",
+    "example": {
+      "jp": "すぐ来ます。",
+      "reading": "すぐきます。",
+      "zh": "馬上來。"
+    }
+  },
+  {
+    "id": "n5-v387",
+    "level": "N5",
+    "word": "いつも",
+    "reading": "いつも",
+    "pos": "副詞",
+    "meaning_zh": "總是",
+    "example": {
+      "jp": "いつも忙しいです。",
+      "reading": "いつもいそがしいです。",
+      "zh": "總是很忙。"
+    }
+  },
+  {
+    "id": "n5-v388",
+    "level": "N5",
+    "word": "時々",
+    "reading": "ときどき",
+    "pos": "副詞",
+    "meaning_zh": "有時",
+    "example": {
+      "jp": "時々映画を見ます。",
+      "reading": "ときどきえいがをみます。",
+      "zh": "有時看電影。"
+    }
+  },
+  {
+    "id": "n5-v389",
+    "level": "N5",
+    "word": "たぶん",
+    "reading": "たぶん",
+    "pos": "副詞",
+    "meaning_zh": "大概",
+    "example": {
+      "jp": "たぶん晴れです。",
+      "reading": "たぶんはれです。",
+      "zh": "大概是晴天。"
+    }
+  },
+  {
+    "id": "n5-v390",
+    "level": "N5",
+    "word": "ちょっと",
+    "reading": "ちょっと",
+    "pos": "副詞",
+    "meaning_zh": "一下;稍微",
+    "example": {
+      "jp": "ちょっと待ってください。",
+      "reading": "ちょっとまってください。",
+      "zh": "請稍等一下。"
+    }
+  },
+  {
+    "id": "n5-v391",
+    "level": "N5",
+    "word": "一緒に",
+    "reading": "いっしょに",
+    "pos": "副詞",
+    "meaning_zh": "一起",
+    "example": {
+      "jp": "一緒に行きましょう。",
+      "reading": "いっしょにいきましょう。",
+      "zh": "一起去吧。"
+    }
+  },
+  {
+    "id": "n5-v392",
+    "level": "N5",
+    "word": "すぐに",
+    "reading": "すぐに",
+    "pos": "副詞",
+    "meaning_zh": "立刻",
+    "example": {
+      "jp": "すぐに返事します。",
+      "reading": "すぐにへんじします。",
+      "zh": "立刻回覆。"
+    }
+  },
+  {
+    "id": "n5-v393",
+    "level": "N5",
+    "word": "ゆっくり",
+    "reading": "ゆっくり",
+    "pos": "副詞",
+    "meaning_zh": "慢慢地",
+    "example": {
+      "jp": "ゆっくり話してください。",
+      "reading": "ゆっくりはなしてください。",
+      "zh": "請慢慢說。"
+    }
+  },
+  {
+    "id": "n5-v394",
+    "level": "N5",
+    "word": "初めて",
+    "reading": "はじめて",
+    "pos": "副詞",
+    "meaning_zh": "第一次",
+    "example": {
+      "jp": "初めて日本へ行きます。",
+      "reading": "はじめてにほんへいきます。",
+      "zh": "第一次去日本。"
+    }
+  },
+  {
+    "id": "n5-v395",
+    "level": "N5",
+    "word": "だんだん",
+    "reading": "だんだん",
+    "pos": "副詞",
+    "meaning_zh": "漸漸地",
+    "example": {
+      "jp": "だんだん寒くなります。",
+      "reading": "だんだんさむくなります。",
+      "zh": "漸漸變冷。"
+    }
+  },
+  {
+    "id": "n5-v396",
+    "level": "N5",
+    "word": "すぐそこ",
+    "reading": "すぐそこ",
+    "pos": "副詞",
+    "meaning_zh": "就在那裡",
+    "example": {
+      "jp": "駅はすぐそこです。",
+      "reading": "えきはすぐそこです。",
+      "zh": "車站就在那裡。"
+    }
+  },
+  {
+    "id": "n5-v397",
+    "level": "N5",
+    "word": "もちろん",
+    "reading": "もちろん",
+    "pos": "副詞",
+    "meaning_zh": "當然",
+    "example": {
+      "jp": "もちろん行きます。",
+      "reading": "もちろんいきます。",
+      "zh": "當然去。"
+    }
+  },
+  {
+    "id": "n5-v398",
+    "level": "N5",
+    "word": "何",
+    "reading": "なに",
+    "pos": "名詞",
+    "meaning_zh": "什麼",
+    "example": {
+      "jp": "これは何ですか。",
+      "reading": "これはなんですか。",
+      "zh": "這是什麼?"
+    }
+  },
+  {
+    "id": "n5-v399",
+    "level": "N5",
+    "word": "誰",
+    "reading": "だれ",
+    "pos": "名詞",
+    "meaning_zh": "誰",
+    "example": {
+      "jp": "あの人は誰ですか。",
+      "reading": "あのひとはだれですか。",
+      "zh": "那個人是誰?"
+    }
+  },
+  {
+    "id": "n5-v400",
+    "level": "N5",
+    "word": "どこ",
+    "reading": "どこ",
+    "pos": "名詞",
+    "meaning_zh": "哪裡",
+    "example": {
+      "jp": "トイレはどこですか。",
+      "reading": "といれはどこですか。",
+      "zh": "廁所在哪裡?"
+    }
+  },
+  {
+    "id": "n5-v401",
+    "level": "N5",
+    "word": "いつ",
+    "reading": "いつ",
+    "pos": "名詞",
+    "meaning_zh": "什麼時候",
+    "example": {
+      "jp": "誕生日はいつですか。",
+      "reading": "たんじょうびはいつですか。",
+      "zh": "生日是什麼時候?"
+    }
+  },
+  {
+    "id": "n5-v402",
+    "level": "N5",
+    "word": "どちら",
+    "reading": "どちら",
+    "pos": "名詞",
+    "meaning_zh": "哪一個;哪邊",
+    "example": {
+      "jp": "どちらが好きですか。",
+      "reading": "どちらがすきですか。",
+      "zh": "喜歡哪一個?"
+    }
+  },
+  {
+    "id": "n5-v403",
+    "level": "N5",
+    "word": "どれ",
+    "reading": "どれ",
+    "pos": "名詞",
+    "meaning_zh": "哪個(三者以上)",
+    "example": {
+      "jp": "どれがいいですか。",
+      "reading": "どれがいいですか。",
+      "zh": "哪個好?"
+    }
+  },
+  {
+    "id": "n5-v404",
+    "level": "N5",
+    "word": "どの",
+    "reading": "どの",
+    "pos": "連体詞",
+    "meaning_zh": "哪個(+名詞)",
+    "example": {
+      "jp": "どの本が面白いですか。",
+      "reading": "どのほんがおもしろいですか。",
+      "zh": "哪本書有趣?"
+    }
+  },
+  {
+    "id": "n5-v405",
+    "level": "N5",
+    "word": "どんな",
+    "reading": "どんな",
+    "pos": "連体詞",
+    "meaning_zh": "什麼樣的",
+    "example": {
+      "jp": "どんな音楽が好きですか。",
+      "reading": "どんなおんがくがすきですか。",
+      "zh": "喜歡什麼樣的音樂?"
+    }
+  },
+  {
+    "id": "n5-v406",
+    "level": "N5",
+    "word": "なぜ",
+    "reading": "なぜ",
+    "pos": "副詞",
+    "meaning_zh": "為什麼",
+    "example": {
+      "jp": "なぜ遅れましたか。",
+      "reading": "なぜおくれましたか。",
+      "zh": "為什麼遲到了?"
+    }
+  },
+  {
+    "id": "n5-v407",
+    "level": "N5",
+    "word": "どうして",
+    "reading": "どうして",
+    "pos": "副詞",
+    "meaning_zh": "為什麼",
+    "example": {
+      "jp": "どうして泣いていますか。",
+      "reading": "どうしてないていますか。",
+      "zh": "為什麼在哭?"
+    }
+  },
+  {
+    "id": "n5-v408",
+    "level": "N5",
+    "word": "どう",
+    "reading": "どう",
+    "pos": "副詞",
+    "meaning_zh": "如何",
+    "example": {
+      "jp": "調子はどうですか。",
+      "reading": "ちょうしはどうですか。",
+      "zh": "狀況如何?"
+    }
+  },
+  {
+    "id": "n5-v409",
+    "level": "N5",
+    "word": "トイレ",
+    "reading": "トイレ",
+    "pos": "名詞",
+    "meaning_zh": "廁所",
+    "example": {
+      "jp": "トイレに行きます。",
+      "reading": "といれにいきます。",
+      "zh": "去廁所。"
+    }
+  },
+  {
+    "id": "n5-v410",
+    "level": "N5",
+    "word": "テスト",
+    "reading": "テスト",
+    "pos": "名詞",
+    "meaning_zh": "考試",
+    "example": {
+      "jp": "テストがあります。",
+      "reading": "てすとがあります。",
+      "zh": "有考試。"
+    }
+  },
+  {
+    "id": "n5-v411",
+    "level": "N5",
+    "word": "ニュース",
+    "reading": "ニュース",
+    "pos": "名詞",
+    "meaning_zh": "新聞",
+    "example": {
+      "jp": "ニュースを見ます。",
+      "reading": "にゅーすをみます。",
+      "zh": "看新聞。"
+    }
+  },
+  {
+    "id": "n5-v412",
+    "level": "N5",
+    "word": "プレゼント",
+    "reading": "プレゼント",
+    "pos": "名詞",
+    "meaning_zh": "禮物",
+    "example": {
+      "jp": "プレゼントをもらいました。",
+      "reading": "ぷれぜんとをもらいました。",
+      "zh": "收到了禮物。"
+    }
+  },
+  {
+    "id": "n5-v413",
+    "level": "N5",
+    "word": "パーティー",
+    "reading": "パーティー",
+    "pos": "名詞",
+    "meaning_zh": "派對",
+    "example": {
+      "jp": "パーティーに行きます。",
+      "reading": "ぱーてぃーにいきます。",
+      "zh": "去派對。"
+    }
+  },
+  {
+    "id": "n5-v414",
+    "level": "N5",
+    "word": "スポーツ",
+    "reading": "スポーツ",
+    "pos": "名詞",
+    "meaning_zh": "運動",
+    "example": {
+      "jp": "スポーツが好きです。",
+      "reading": "すぽーつがすきです。",
+      "zh": "喜歡運動。"
+    }
+  },
+  {
+    "id": "n5-v415",
+    "level": "N5",
+    "word": "サッカー",
+    "reading": "サッカー",
+    "pos": "名詞",
+    "meaning_zh": "足球",
+    "example": {
+      "jp": "サッカーをします。",
+      "reading": "さっかーをします。",
+      "zh": "踢足球。"
+    }
+  },
+  {
+    "id": "n5-v416",
+    "level": "N5",
+    "word": "ホテル",
+    "reading": "ホテル",
+    "pos": "名詞",
+    "meaning_zh": "飯店",
+    "example": {
+      "jp": "ホテルに泊まります。",
+      "reading": "ほてるにとまります。",
+      "zh": "住飯店。"
+    }
+  },
+  {
+    "id": "n5-v417",
+    "level": "N5",
+    "word": "エレベーター",
+    "reading": "エレベーター",
+    "pos": "名詞",
+    "meaning_zh": "電梯",
+    "example": {
+      "jp": "エレベーターに乗ります。",
+      "reading": "えれべーたーにのります。",
+      "zh": "搭電梯。"
+    }
+  },
+  {
+    "id": "n5-v418",
+    "level": "N5",
+    "word": "アパート",
+    "reading": "アパート",
+    "pos": "名詞",
+    "meaning_zh": "公寓",
+    "example": {
+      "jp": "アパートに住んでいます。",
+      "reading": "あぱーとにすんでいます。",
+      "zh": "住在公寓。"
+    }
+  },
+  {
+    "id": "n5-v419",
+    "level": "N5",
+    "word": "ノート",
+    "reading": "ノート",
+    "pos": "名詞",
+    "meaning_zh": "筆記本",
+    "example": {
+      "jp": "ノートを買います。",
+      "reading": "のーとをかいます。",
+      "zh": "買筆記本。"
+    }
+  },
+  {
+    "id": "n5-v420",
+    "level": "N5",
+    "word": "バナナ",
+    "reading": "バナナ",
+    "pos": "名詞",
+    "meaning_zh": "香蕉",
+    "example": {
+      "jp": "バナナを食べます。",
+      "reading": "ばななをたべます。",
+      "zh": "吃香蕉。"
+    }
+  },
+  {
+    "id": "n5-v421",
+    "level": "N5",
+    "word": "ジュース",
+    "reading": "ジュース",
+    "pos": "名詞",
+    "meaning_zh": "果汁",
+    "example": {
+      "jp": "ジュースを飲みます。",
+      "reading": "じゅーすをのみます。",
+      "zh": "喝果汁。"
+    }
+  },
+  {
+    "id": "n5-v422",
+    "level": "N5",
+    "word": "シャワー",
+    "reading": "シャワー",
+    "pos": "名詞",
+    "meaning_zh": "淋浴",
+    "example": {
+      "jp": "シャワーを浴びます。",
+      "reading": "しゃわーをあびます。",
+      "zh": "洗澡。"
+    }
+  },
+  {
+    "id": "n5-v423",
+    "level": "N5",
+    "word": "カレンダー",
+    "reading": "カレンダー",
+    "pos": "名詞",
+    "meaning_zh": "月曆",
+    "example": {
+      "jp": "カレンダーを見ます。",
+      "reading": "かれんだーをみます。",
+      "zh": "看月曆。"
+    }
+  },
+  {
+    "id": "n5-v424",
+    "level": "N5",
+    "word": "チケット",
+    "reading": "チケット",
+    "pos": "名詞",
+    "meaning_zh": "票",
+    "example": {
+      "jp": "チケットを買います。",
+      "reading": "ちけっとをかいます。",
+      "zh": "買票。"
+    }
+  },
+  {
+    "id": "n5-v425",
+    "level": "N5",
+    "word": "そして",
+    "reading": "そして",
+    "pos": "接続詞",
+    "meaning_zh": "然後",
+    "example": {
+      "jp": "朝ご飯を食べます。そして学校へ行きます。",
+      "reading": "あさごはんをたべます。そしてがっこうへいきます。",
+      "zh": "吃早餐，然後去學校。"
+    }
+  },
+  {
+    "id": "n5-v426",
+    "level": "N5",
+    "word": "それから",
+    "reading": "それから",
+    "pos": "接続詞",
+    "meaning_zh": "然後;之後",
+    "example": {
+      "jp": "宿題をします。それから寝ます。",
+      "reading": "しゅくだいをします。それからねます。",
+      "zh": "寫作業，然後睡覺。"
+    }
+  },
+  {
+    "id": "n5-v427",
+    "level": "N5",
+    "word": "でも",
+    "reading": "でも",
+    "pos": "接続詞",
+    "meaning_zh": "但是",
+    "example": {
+      "jp": "高いです。でも買います。",
+      "reading": "たかいです。でもかいます。",
+      "zh": "很貴，但是要買。"
+    }
+  },
+  {
+    "id": "n5-v428",
+    "level": "N5",
+    "word": "しかし",
+    "reading": "しかし",
+    "pos": "接続詞",
+    "meaning_zh": "然而",
+    "example": {
+      "jp": "雨です。しかし出かけます。",
+      "reading": "あめです。しかしでかけます。",
+      "zh": "下雨，然而還是要出門。"
+    }
+  },
+  {
+    "id": "n5-v429",
+    "level": "N5",
+    "word": "だから",
+    "reading": "だから",
+    "pos": "接続詞",
+    "meaning_zh": "所以",
+    "example": {
+      "jp": "雨です。だから傘を持って行きます。",
+      "reading": "あめです。だからかさをもっていきます。",
+      "zh": "下雨，所以帶傘去。"
+    }
+  },
+  {
+    "id": "n5-v430",
+    "level": "N5",
+    "word": "では",
+    "reading": "では",
+    "pos": "接続詞",
+    "meaning_zh": "那麼",
+    "example": {
+      "jp": "では、始めましょう。",
+      "reading": "では、はじめましょう。",
+      "zh": "那麼，開始吧。"
+    }
+  },
+  {
+    "id": "n5-v431",
+    "level": "N5",
+    "word": "または",
+    "reading": "または",
+    "pos": "接続詞",
+    "meaning_zh": "或者",
+    "example": {
+      "jp": "電車またはバスで行きます。",
+      "reading": "でんしゃまたはばすでいきます。",
+      "zh": "搭電車或公車去。"
+    }
+  }
+]
